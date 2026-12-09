@@ -67,6 +67,7 @@ The icons of the Flisk apps, as images you can paste or upload anywhere, in the 
 | <img src="apps/png/ranker-64.png" width="28" alt="Ranker"> | [Ranker](https://ranker.flisk.si) | [ranker.svg](apps/ranker.svg), [512](apps/png/ranker-512.png), [128](apps/png/ranker-128.png), [64](apps/png/ranker-64.png), [32](apps/png/ranker-32.png) |
 | <img src="apps/png/studio-64.png" width="28" alt="Studio"> | [Studio](https://studio.flisk.si) | [studio.svg](apps/studio.svg), [512](apps/png/studio-512.png), [128](apps/png/studio-128.png), [64](apps/png/studio-64.png), [32](apps/png/studio-32.png) |
 | <img src="apps/png/maps-64.png" width="28" alt="Maps"> | [Maps](https://maps.flisk.si) | [maps.svg](apps/maps.svg), [512](apps/png/maps-512.png), [128](apps/png/maps-128.png), [64](apps/png/maps-64.png), [32](apps/png/maps-32.png) |
+| <img src="apps/png/browser-64.png" width="28" alt="Browser"> | [Browser](https://github.com/flisk-sh/browser) | [browser.svg](apps/browser.svg), [512](apps/png/browser-512.png), [128](apps/png/browser-128.png), [64](apps/png/browser-64.png), [32](apps/png/browser-32.png) |
 
 Use them the same way as the bolt, for example in a GitHub README: `<img src="https://raw.githubusercontent.com/flisk-sh/flisk-emoji/main/apps/png/citable-64.png" width="20" alt="Citable">`.
 
