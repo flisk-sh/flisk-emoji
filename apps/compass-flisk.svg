@@ -1,30 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Compass Flisk">
-  <title>Compass Flisk</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Compass Flisk Purple">
+  <title>Compass Flisk Purple</title>
   <defs>
     <linearGradient id="g" x1="20%" y1="0%" x2="80%" y2="100%">
-      <stop offset="0" stop-color="#5ee0a0"/>
-      <stop offset="1" stop-color="#1f9d6b"/>
+      <stop offset="0" stop-color="#c084fc"/>
+      <stop offset="1" stop-color="#7c3aed"/>
     </linearGradient>
     <radialGradient id="dial" cx="50%" cy="50%" r="58%">
-      <stop offset="0" stop-color="#f7fffb"/>
-      <stop offset="1" stop-color="#cfeee2"/>
+      <stop offset="0" stop-color="#faf5ff"/>
+      <stop offset="1" stop-color="#e9d5ff"/>
     </radialGradient>
   </defs>
-  <!-- brass rim -->
-  <circle cx="64" cy="64" r="60" fill="#b88a3b" stroke="#7a5a24" stroke-width="3"/>
-  <circle cx="64" cy="64" r="54" fill="url(#dial)" stroke="#7a5a24" stroke-width="2"/>
-  <!-- cardinal letters -->
-  <g font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#1f5f46" text-anchor="middle">
+  <circle cx="64" cy="64" r="60" fill="#7c3aed" stroke="#4c1d95" stroke-width="3"/>
+  <circle cx="64" cy="64" r="54" fill="url(#dial)" stroke="#4c1d95" stroke-width="2"/>
+  <g font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#5b21b6" text-anchor="middle">
     <text x="64" y="20">N</text>
     <text x="64" y="114">S</text>
     <text x="14" y="68">W</text>
     <text x="114" y="68">E</text>
   </g>
-  <!-- compass needle -->
-  <path d="M64 28 L70 64 L64 60 L58 64 Z" fill="#d64545"/>
-  <path d="M64 100 L70 64 L64 68 L58 64 Z" fill="#2b6cb0"/>
-  <circle cx="64" cy="64" r="6" fill="#333" stroke="#fff" stroke-width="2"/>
-  <!-- Flisk thunder badge in center -->
-  <circle cx="64" cy="64" r="18" fill="#0f2a24" stroke="#2fbf8f" stroke-width="2"/>
-  <path d="M70 50 54 66h12l-4 18 24-30H68z" fill="url(#g)" stroke="#16805a" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M64 28 L70 64 L64 60 L58 64 Z" fill="#ec4899"/>
+  <path d="M64 100 L70 64 L64 68 L58 64 Z" fill="#6366f1"/>
+  <circle cx="64" cy="64" r="6" fill="#1e1b4b" stroke="#fff" stroke-width="2"/>
+  <circle cx="64" cy="64" r="18" fill="#2e1065" stroke="#a78bfa" stroke-width="2"/>
+  <path d="M70 50 54 66h12l-4 18 24-30H68z" fill="url(#g)" stroke="#4c1d95" stroke-width="1.5" stroke-linejoin="round"/>
 </svg>
