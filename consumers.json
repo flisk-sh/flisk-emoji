@@ -223,7 +223,7 @@
   },
   "platform": {
     "files": {
-      "web/public/icon.svg": "apps/platform.svg"
+      "public/icon.svg": "apps/platform.svg"
     }
   },
   "ranker": {
