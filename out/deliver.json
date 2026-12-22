@@ -508,7 +508,7 @@
   }
  },
  "platform": {
-  "web/public/icon.svg": {
+  "public/icon.svg": {
    "from": "apps/platform.svg",
    "sha": "92485fd423e35c815373a0437080acc4e3581e98"
   }
