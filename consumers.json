@@ -1,9 +1,24 @@
 {
+  "analytics": {
+    "files": {
+      "src/icon.js": "out/flisk-analytics.icon.js"
+    }
+  },
+  "bot": {
+    "files": {
+      "src/icon.js": "out/bot.icon.js"
+    }
+  },
   "browser": {
     "files": {
       "mac/Resources/AppIcon.icns": "out/flisk-browser.icns",
       "website/public/icon.svg": "apps/flisk-browser.svg",
       "website/public/apple-touch-icon.png": "out/flisk-browser.touch.png"
+    }
+  },
+  "chat": {
+    "files": {
+      "src/icon.js": "out/chat.icon.js"
     }
   },
   "cilytics": {
@@ -37,6 +52,12 @@
       "resources/AppIcon.icns": "out/control.icns",
       "website/public/logo.svg": "apps/control.svg",
       "website/public/apple-touch-icon.png": "out/control.touch.png"
+    }
+  },
+  "fleet": {
+    "files": {
+      "src/icon.js": "out/fleet.icon.js",
+      "src/icon-512.js": "out/fleet.icon-512.js"
     }
   },
   "flisk-inference": {
@@ -148,6 +169,13 @@
       "src/icon.js": "out/gardener.icon.js"
     }
   },
+  "gel": {
+    "files": {
+      "site/public/icon.svg": "apps/small/gel.svg",
+      "site/public/favicon.ico": "out/gel.favicon.ico",
+      "site/public/apple-touch-icon.png": "out/gel.touch.png"
+    }
+  },
   "grow": {
     "files": {
       "src/icon.js": "out/grow.icon.js"
@@ -173,6 +201,11 @@
     "files": {
       "src/icon.js": "out/library.icon.js",
       "src/icon-512.js": "out/library.icon-512.js"
+    }
+  },
+  "login": {
+    "files": {
+      "src/icon.js": "out/login.icon.js"
     }
   },
   "maps": {
@@ -229,9 +262,19 @@
       "src/icon-512.js": "out/search.icon-512.js"
     }
   },
+  "ship": {
+    "files": {
+      "src/icon.js": "out/ship.icon.js"
+    }
+  },
   "studio": {
     "files": {
       "public/icon.svg": "apps/small/studio.svg"
+    }
+  },
+  "traces": {
+    "files": {
+      "src/icon.js": "out/traces.icon.js"
     }
   },
   "translate": {

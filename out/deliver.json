@@ -1,4 +1,16 @@
 {
+ "analytics": {
+  "src/icon.js": {
+   "from": "out/flisk-analytics.icon.js",
+   "sha": "b15502e7aab3c3be65a9d2d00d2dc78f757568c6"
+  }
+ },
+ "bot": {
+  "src/icon.js": {
+   "from": "out/bot.icon.js",
+   "sha": "94733cd8ec33b6e9f9c8f95252d2513d43563360"
+  }
+ },
  "browser": {
   "mac/Resources/AppIcon.icns": {
    "from": "out/flisk-browser.icns",
@@ -11,6 +23,12 @@
   "website/public/apple-touch-icon.png": {
    "from": "out/flisk-browser.touch.png",
    "sha": "5285382c22337bca14c20b4123df49ab1b699a79"
+  }
+ },
+ "chat": {
+  "src/icon.js": {
+   "from": "out/chat.icon.js",
+   "sha": "529adc67fe3c7ffb20fbb33a472e2672e734950a"
   }
  },
  "cilytics": {
@@ -73,6 +91,16 @@
   "website/public/apple-touch-icon.png": {
    "from": "out/control.touch.png",
    "sha": "26270d462a7dad52f3dcf39e5e307c1a2ade938e"
+  }
+ },
+ "fleet": {
+  "src/icon.js": {
+   "from": "out/fleet.icon.js",
+   "sha": "e220d0f624b208e857850c1ebc075c95dfa305aa"
+  },
+  "src/icon-512.js": {
+   "from": "out/fleet.icon-512.js",
+   "sha": "304a2d48da41a43c331e6ce453897e2ea9ab0435"
   }
  },
  "flisk-inference": {
@@ -397,6 +425,20 @@
    "sha": "dd6d9dbaf7ea7941dc05560746adea118c77e35f"
   }
  },
+ "gel": {
+  "site/public/icon.svg": {
+   "from": "apps/small/gel.svg",
+   "sha": "503159e9e81fea15bf19ac1e2875f5365f3b8547"
+  },
+  "site/public/favicon.ico": {
+   "from": "out/gel.favicon.ico",
+   "sha": "c63b8d6e24b51445654ffbbe2b828577a39a32c6"
+  },
+  "site/public/apple-touch-icon.png": {
+   "from": "out/gel.touch.png",
+   "sha": "b8987bc6fdab8aa26f73dc385866ed1423c700a8"
+  }
+ },
  "grow": {
   "src/icon.js": {
    "from": "out/grow.icon.js",
@@ -433,6 +475,12 @@
   "src/icon-512.js": {
    "from": "out/library.icon-512.js",
    "sha": "c7c5605a031d112b98269d6c64c70c523310d61c"
+  }
+ },
+ "login": {
+  "src/icon.js": {
+   "from": "out/login.icon.js",
+   "sha": "16ad9b8d277f2bd81596719142c5fc1e27328c6c"
   }
  },
  "maps": {
@@ -525,10 +573,22 @@
    "sha": "7b4866e9e3a02af294fee56c4b90dc9337542f5d"
   }
  },
+ "ship": {
+  "src/icon.js": {
+   "from": "out/ship.icon.js",
+   "sha": "72219144251c2ff876e27da5be732020f1dafa2f"
+  }
+ },
  "studio": {
   "public/icon.svg": {
    "from": "apps/small/studio.svg",
    "sha": "b87af22727e9126b598433335067c38b84e00dbf"
+  }
+ },
+ "traces": {
+  "src/icon.js": {
+   "from": "out/traces.icon.js",
+   "sha": "254bf3302e9a9938075baac939dacb1137e44918"
   }
  },
  "translate": {
