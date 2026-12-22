@@ -1,0 +1,149 @@
+{
+  "browser": {
+    "files": {
+      "mac/Resources/AppIcon.icns": "out/flisk-browser.icns",
+      "website/public/icon.svg": "apps/flisk-browser.svg",
+      "website/public/apple-touch-icon.png": "out/flisk-browser.touch.png"
+    }
+  },
+  "cilytics": {
+    "files": {
+      "site/favicon.svg": "apps/small/cilytics.svg"
+    }
+  },
+  "code": {
+    "files": {
+      "mac/icon/AppIcon.icns": "out/code.icns",
+      "website/public/site/media/icon.svg": "apps/code.svg"
+    }
+  },
+  "command-comparer": {
+    "files": {
+      "assets/favicon.svg": "apps/small/command-comparer.svg",
+      "favicon.ico": "out/command-comparer.favicon.ico",
+      "apple-touch-icon.png": "out/command-comparer.touch.png"
+    }
+  },
+  "control": {
+    "files": {
+      "resources/AppIcon.icns": "out/control.icns",
+      "website/public/logo.svg": "apps/control.svg",
+      "website/public/apple-touch-icon.png": "out/control.touch.png"
+    }
+  },
+  "flisk-inference": {
+    "files": {
+      "services/app/web/public/icon.svg": "apps/flisk-inference.svg",
+      "services/app/web/public/favicon.ico": "out/flisk-inference.favicon.ico",
+      "services/app/web/public/apple-touch-icon.png": "out/flisk-inference.touch.png"
+    }
+  },
+  "flisk.si": {
+    "icons": {
+      "folder": "assets/icons",
+      "look": "small",
+      "names": [
+        "awesome",
+        "bot",
+        "browser",
+        "build-me-an-app",
+        "cfworker2browser",
+        "chat",
+        "checks",
+        "cilytics",
+        "citable",
+        "code",
+        "command-comparer",
+        "connectors",
+        "control",
+        "devex-roadmap",
+        "doc",
+        "download",
+        "emoji",
+        "example",
+        "fleet",
+        "flisk-analytics",
+        "flisk-browser",
+        "flisk-cli",
+        "flisk-export",
+        "flisk-import",
+        "flisk-inference",
+        "flisk-model",
+        "flisk-tools",
+        "fliskos",
+        "founder",
+        "games",
+        "gardener",
+        "gel",
+        "grow",
+        "helpdock",
+        "host",
+        "jobs",
+        "lab",
+        "learn-ai",
+        "library",
+        "live-preview",
+        "login",
+        "maps",
+        "package",
+        "personal-demos",
+        "platform",
+        "plugin",
+        "put-my-page-online",
+        "ranker",
+        "readme-checker",
+        "readme-diagram",
+        "run-my-agents",
+        "search",
+        "ship",
+        "skills",
+        "stack",
+        "studio",
+        "template",
+        "traces",
+        "translate",
+        "videos",
+        "voto",
+        "websites"
+      ]
+    }
+  },
+  "fliskos": {
+    "files": {
+      "macos/AppIcon.icns": "out/fliskos.icns",
+      "windows/AppIcon.ico": "out/fliskos.app.ico",
+      "website/public/logo.svg": "apps/fliskos.svg",
+      "website/public/apple-touch-icon.png": "out/fliskos.touch.png",
+      "website/public/favicon.ico": "out/fliskos.favicon.ico",
+      "website/public/favicon.png": "apps/png/fliskos-64.png",
+      "website/public/icon-192.png": "out/fliskos.192.png"
+    }
+  },
+  "games": {
+    "files": {
+      "public/favicon.svg": "apps/small/games.svg"
+    }
+  },
+  "platform": {
+    "files": {
+      "web/public/icon.svg": "apps/platform.svg"
+    }
+  },
+  "roadmap": {
+    "files": {
+      "assets/favicon.svg": "apps/small/devex-roadmap.svg",
+      "favicon.ico": "out/devex-roadmap.favicon.ico",
+      "apple-touch-icon.png": "out/devex-roadmap.touch.png"
+    }
+  },
+  "studio": {
+    "files": {
+      "public/icon.svg": "apps/small/studio.svg"
+    }
+  },
+  "websites": {
+    "files": {
+      "src/favicon.svg": "apps/small/websites.svg"
+    }
+  }
+}

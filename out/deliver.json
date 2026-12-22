@@ -1,0 +1,392 @@
+{
+ "browser": {
+  "mac/Resources/AppIcon.icns": {
+   "from": "out/flisk-browser.icns",
+   "sha": "f6eef7eb5d9a33714dcb50629183382f2ed5b79a"
+  },
+  "website/public/icon.svg": {
+   "from": "apps/flisk-browser.svg",
+   "sha": "2d7237bfe674b321d51e957d12203339e7131a15"
+  },
+  "website/public/apple-touch-icon.png": {
+   "from": "out/flisk-browser.touch.png",
+   "sha": "5285382c22337bca14c20b4123df49ab1b699a79"
+  }
+ },
+ "cilytics": {
+  "site/favicon.svg": {
+   "from": "apps/small/cilytics.svg",
+   "sha": "148bf10f91e0af361343fb265502f4010826abe8"
+  }
+ },
+ "code": {
+  "mac/icon/AppIcon.icns": {
+   "from": "out/code.icns",
+   "sha": "5f095473b0577f19d14953c963946bac9caae0ef"
+  },
+  "website/public/site/media/icon.svg": {
+   "from": "apps/code.svg",
+   "sha": "ad48ba6ca603f2b19f20808e4e30608786bcb88c"
+  }
+ },
+ "command-comparer": {
+  "assets/favicon.svg": {
+   "from": "apps/small/command-comparer.svg",
+   "sha": "f3e7d5308cc00bba67e2822d11004069d3da5f1c"
+  },
+  "favicon.ico": {
+   "from": "out/command-comparer.favicon.ico",
+   "sha": "165b498931f6bc0f4361c908e6b720d503befe7d"
+  },
+  "apple-touch-icon.png": {
+   "from": "out/command-comparer.touch.png",
+   "sha": "885c924fc5b90ed3e81b63c2eeaaa8b8abb164e8"
+  }
+ },
+ "control": {
+  "resources/AppIcon.icns": {
+   "from": "out/control.icns",
+   "sha": "05d3514cb48c8317f5d30845e6359a5459919c2c"
+  },
+  "website/public/logo.svg": {
+   "from": "apps/control.svg",
+   "sha": "1b86f932c5f11449159e5083f03927a11f7fbb8c"
+  },
+  "website/public/apple-touch-icon.png": {
+   "from": "out/control.touch.png",
+   "sha": "26270d462a7dad52f3dcf39e5e307c1a2ade938e"
+  }
+ },
+ "flisk-inference": {
+  "services/app/web/public/icon.svg": {
+   "from": "apps/flisk-inference.svg",
+   "sha": "a64148d4dcc63ffc1d40079b2ade4bc4753eab4c"
+  },
+  "services/app/web/public/favicon.ico": {
+   "from": "out/flisk-inference.favicon.ico",
+   "sha": "e48ebfcd89fac84afd6b98817d839720112ae56b"
+  },
+  "services/app/web/public/apple-touch-icon.png": {
+   "from": "out/flisk-inference.touch.png",
+   "sha": "cbe56a5393a691e229b26fda569528db89a2279f"
+  }
+ },
+ "flisk.si": {
+  "assets/icons/awesome.svg": {
+   "from": "kinds/small/awesome.svg",
+   "sha": "dadf685dc39a7747cf149380deaec204056119ed"
+  },
+  "assets/icons/bot.svg": {
+   "from": "apps/small/bot.svg",
+   "sha": "e6c1b00c9d3fcc343ea63c822ac13749051e3dc7"
+  },
+  "assets/icons/browser.svg": {
+   "from": "apps/small/browser.svg",
+   "sha": "362d9e51070f1ddd01cf5707634e708d14d405ff"
+  },
+  "assets/icons/build-me-an-app.svg": {
+   "from": "apps/small/build-me-an-app.svg",
+   "sha": "af969b5cb18d7d0e0d9a11e8dab055d994950a26"
+  },
+  "assets/icons/cfworker2browser.svg": {
+   "from": "apps/small/cfworker2browser.svg",
+   "sha": "38416bcbc6afb07be88d379e22f5f911fd504e78"
+  },
+  "assets/icons/chat.svg": {
+   "from": "apps/small/chat.svg",
+   "sha": "c75f347b0a19526df5abc6a30f1f8a2a3fb77e8a"
+  },
+  "assets/icons/checks.svg": {
+   "from": "kinds/small/checks.svg",
+   "sha": "0ed0e3af9aa7bc596c9aacae82d286bd7977cf28"
+  },
+  "assets/icons/cilytics.svg": {
+   "from": "apps/small/cilytics.svg",
+   "sha": "148bf10f91e0af361343fb265502f4010826abe8"
+  },
+  "assets/icons/citable.svg": {
+   "from": "apps/small/citable.svg",
+   "sha": "e4864cd4cf16742b5664a5da5e7fcf2dc02dd46e"
+  },
+  "assets/icons/code.svg": {
+   "from": "apps/small/code.svg",
+   "sha": "78fcfea7a1e45a5f4e71a1abe629c113225138c3"
+  },
+  "assets/icons/command-comparer.svg": {
+   "from": "apps/small/command-comparer.svg",
+   "sha": "f3e7d5308cc00bba67e2822d11004069d3da5f1c"
+  },
+  "assets/icons/connectors.svg": {
+   "from": "apps/small/connectors.svg",
+   "sha": "ce2911a7af41f499537e8f720b8734e2e75d64a4"
+  },
+  "assets/icons/control.svg": {
+   "from": "apps/small/control.svg",
+   "sha": "5a1b84ebb5fe11ff43ff44c92d82f796f09d87ee"
+  },
+  "assets/icons/devex-roadmap.svg": {
+   "from": "apps/small/devex-roadmap.svg",
+   "sha": "c4a4c5bdc7ed969c3369254201b4c3df01099c14"
+  },
+  "assets/icons/doc.svg": {
+   "from": "kinds/small/doc.svg",
+   "sha": "0672835c4eeb8c72c243b69443505d1458547066"
+  },
+  "assets/icons/download.svg": {
+   "from": "kinds/small/download.svg",
+   "sha": "e55a9a626ae8d69040d1277022fe7a2890a5488e"
+  },
+  "assets/icons/emoji.svg": {
+   "from": "kinds/small/emoji.svg",
+   "sha": "a54dfb15209b998f755ddf006a8c3cafbee2dde5"
+  },
+  "assets/icons/example.svg": {
+   "from": "kinds/small/example.svg",
+   "sha": "1e886a7afb508fccbab4fb3f137b2548e2e75550"
+  },
+  "assets/icons/fleet.svg": {
+   "from": "apps/small/fleet.svg",
+   "sha": "56d97bee76bddf090a4003e8f5d2e5d6374eaac0"
+  },
+  "assets/icons/flisk-analytics.svg": {
+   "from": "apps/small/flisk-analytics.svg",
+   "sha": "f0f777df3fb108c156a34e16539b09fb38a4a1c8"
+  },
+  "assets/icons/flisk-browser.svg": {
+   "from": "apps/small/flisk-browser.svg",
+   "sha": "df241b0867e28f930c3b8dabce015a29079b71a3"
+  },
+  "assets/icons/flisk-cli.svg": {
+   "from": "apps/small/flisk-cli.svg",
+   "sha": "4b99c061157168312b57d3558e4e2a75523a9799"
+  },
+  "assets/icons/flisk-export.svg": {
+   "from": "apps/small/flisk-export.svg",
+   "sha": "425a9165fa3640289a58eb2986d661ccf69745e9"
+  },
+  "assets/icons/flisk-import.svg": {
+   "from": "apps/small/flisk-import.svg",
+   "sha": "d12e6426a1ef39bfe339f791510f996c2c7bb4d4"
+  },
+  "assets/icons/flisk-inference.svg": {
+   "from": "apps/small/flisk-inference.svg",
+   "sha": "75ce4f004153866e0a71fd65c30dcb2d33b364d8"
+  },
+  "assets/icons/flisk-model.svg": {
+   "from": "apps/small/flisk-model.svg",
+   "sha": "473dcfc2263e5c52240f72ff7e3f1d81e2b82892"
+  },
+  "assets/icons/flisk-tools.svg": {
+   "from": "apps/small/flisk-tools.svg",
+   "sha": "3169e575152bf1067b45768146a4f17c409f079d"
+  },
+  "assets/icons/fliskos.svg": {
+   "from": "apps/small/fliskos.svg",
+   "sha": "a241cd9600fc9d3fe6ed8e9db231da4e4622dade"
+  },
+  "assets/icons/founder.svg": {
+   "from": "apps/small/founder.svg",
+   "sha": "ba15f7485b7c9128974e63fa8e386ac97e2aeebd"
+  },
+  "assets/icons/games.svg": {
+   "from": "apps/small/games.svg",
+   "sha": "79d3fa8761fbddcfb6529863de77ae8019b5e62b"
+  },
+  "assets/icons/gardener.svg": {
+   "from": "apps/small/gardener.svg",
+   "sha": "60f29f70c7cf29c86972205fe9a5036a152b0f24"
+  },
+  "assets/icons/gel.svg": {
+   "from": "apps/small/gel.svg",
+   "sha": "503159e9e81fea15bf19ac1e2875f5365f3b8547"
+  },
+  "assets/icons/grow.svg": {
+   "from": "apps/small/grow.svg",
+   "sha": "0e7a6ff02b3aefe1a41897c0b308e9d119147596"
+  },
+  "assets/icons/helpdock.svg": {
+   "from": "apps/small/helpdock.svg",
+   "sha": "7b396b8704a1469cf0a460583b207fffb6723aab"
+  },
+  "assets/icons/host.svg": {
+   "from": "apps/small/host.svg",
+   "sha": "3ad16fc8764c5f5842c3586d95627e88487e4dfb"
+  },
+  "assets/icons/jobs.svg": {
+   "from": "apps/small/jobs.svg",
+   "sha": "057b82bea8061950634c0e9ca6ed53bac554218b"
+  },
+  "assets/icons/lab.svg": {
+   "from": "kinds/small/lab.svg",
+   "sha": "628c26e49da8163dc57ee5d242f44bdd1d898fab"
+  },
+  "assets/icons/learn-ai.svg": {
+   "from": "apps/small/learn-ai.svg",
+   "sha": "e4ebc162a15bb9cd881a09beaad2ca4d43b112b2"
+  },
+  "assets/icons/library.svg": {
+   "from": "apps/small/library.svg",
+   "sha": "3754588494fceb136fe51b7d68d7c73ef443ff71"
+  },
+  "assets/icons/live-preview.svg": {
+   "from": "apps/small/live-preview.svg",
+   "sha": "f1afa8d3f0a76717b61c73f3275e48e55fa64224"
+  },
+  "assets/icons/login.svg": {
+   "from": "apps/small/login.svg",
+   "sha": "236675b339e1bc7b2cbf9083c0aa9d9119dc6c87"
+  },
+  "assets/icons/maps.svg": {
+   "from": "apps/small/maps.svg",
+   "sha": "2559da624a2a4d33d151fae5689c135279408f03"
+  },
+  "assets/icons/package.svg": {
+   "from": "kinds/small/package.svg",
+   "sha": "8d06be0bf413e6e0ccd160c6509588e1e7fd233e"
+  },
+  "assets/icons/personal-demos.svg": {
+   "from": "apps/small/personal-demos.svg",
+   "sha": "9df9046016addde8c93e730116b08f880d8bace5"
+  },
+  "assets/icons/platform.svg": {
+   "from": "apps/small/platform.svg",
+   "sha": "a921b026315ef5f238d9eaf70f222d0a1b80670c"
+  },
+  "assets/icons/plugin.svg": {
+   "from": "kinds/small/plugin.svg",
+   "sha": "b74582d7581de4520dc6b5a6d25c5a5c8366c26a"
+  },
+  "assets/icons/put-my-page-online.svg": {
+   "from": "apps/small/put-my-page-online.svg",
+   "sha": "71d968e6425e4de5a24ef5d72d89ecbe3f26138f"
+  },
+  "assets/icons/ranker.svg": {
+   "from": "apps/small/ranker.svg",
+   "sha": "d2b1765c1a47ac0083b15e80e4c14839a1c0cbfd"
+  },
+  "assets/icons/readme-checker.svg": {
+   "from": "apps/small/readme-checker.svg",
+   "sha": "cc9fb2148efb88aad19066bb134adbbb1570d117"
+  },
+  "assets/icons/readme-diagram.svg": {
+   "from": "apps/small/readme-diagram.svg",
+   "sha": "7d13c07796682da6a82515bd23974fcabd1a8111"
+  },
+  "assets/icons/run-my-agents.svg": {
+   "from": "apps/small/run-my-agents.svg",
+   "sha": "715373ca2741e64a10ca635504ace5203f8231c3"
+  },
+  "assets/icons/search.svg": {
+   "from": "apps/small/search.svg",
+   "sha": "10f1e316c0d6229c609ebd0bf1acfa6eda8f5806"
+  },
+  "assets/icons/ship.svg": {
+   "from": "apps/small/ship.svg",
+   "sha": "dacc8d359e8bac0ef434fb59a3fd1e6a61646a2c"
+  },
+  "assets/icons/skills.svg": {
+   "from": "kinds/small/skills.svg",
+   "sha": "957c0f33debf5449773300c07d576ba9c5141273"
+  },
+  "assets/icons/stack.svg": {
+   "from": "kinds/small/stack.svg",
+   "sha": "b94606c657b5daeee3e75c6819ecfa3a9f0e74e6"
+  },
+  "assets/icons/studio.svg": {
+   "from": "apps/small/studio.svg",
+   "sha": "b87af22727e9126b598433335067c38b84e00dbf"
+  },
+  "assets/icons/template.svg": {
+   "from": "kinds/small/template.svg",
+   "sha": "6a380cd2fd54cb84a7cf5bf0852693d00f5375fe"
+  },
+  "assets/icons/traces.svg": {
+   "from": "apps/small/traces.svg",
+   "sha": "e0f80c0fe3103f4bdd6dc7526d27458607e7dbf4"
+  },
+  "assets/icons/translate.svg": {
+   "from": "apps/small/translate.svg",
+   "sha": "22293ec8d7c3a9b9664a58ebe003b68ee8c52989"
+  },
+  "assets/icons/videos.svg": {
+   "from": "apps/small/videos.svg",
+   "sha": "7a9c4a5160d341f2282dd2b370198722720640ec"
+  },
+  "assets/icons/voto.svg": {
+   "from": "apps/small/voto.svg",
+   "sha": "6b15d5b1bdb53afadaca79251098687a3be4e6c7"
+  },
+  "assets/icons/websites.svg": {
+   "from": "apps/small/websites.svg",
+   "sha": "4641525e07ccecc367bd223167de1dc69bc1cfcf"
+  }
+ },
+ "fliskos": {
+  "macos/AppIcon.icns": {
+   "from": "out/fliskos.icns",
+   "sha": "76ded14a88bcf193931829dda342166c7f46af03"
+  },
+  "windows/AppIcon.ico": {
+   "from": "out/fliskos.app.ico",
+   "sha": "50b016c61933d69776f59a9bc21c5333c6c73e73"
+  },
+  "website/public/logo.svg": {
+   "from": "apps/fliskos.svg",
+   "sha": "35034e3b189bca4f62700e65170c5ae782ff0a90"
+  },
+  "website/public/apple-touch-icon.png": {
+   "from": "out/fliskos.touch.png",
+   "sha": "64ae8ee3eb6c8eff76c6667889a84ede884aaec7"
+  },
+  "website/public/favicon.ico": {
+   "from": "out/fliskos.favicon.ico",
+   "sha": "07dc2cd658852333cfef22ce01b47ef2510677ef"
+  },
+  "website/public/favicon.png": {
+   "from": "apps/png/fliskos-64.png",
+   "sha": "4987662e8c8544e8dd4946e93288ec0e723f660f"
+  },
+  "website/public/icon-192.png": {
+   "from": "out/fliskos.192.png",
+   "sha": "bf0608bbeee9799250712576c0b57af131504b84"
+  }
+ },
+ "games": {
+  "public/favicon.svg": {
+   "from": "apps/small/games.svg",
+   "sha": "79d3fa8761fbddcfb6529863de77ae8019b5e62b"
+  }
+ },
+ "platform": {
+  "web/public/icon.svg": {
+   "from": "apps/platform.svg",
+   "sha": "92485fd423e35c815373a0437080acc4e3581e98"
+  }
+ },
+ "roadmap": {
+  "assets/favicon.svg": {
+   "from": "apps/small/devex-roadmap.svg",
+   "sha": "c4a4c5bdc7ed969c3369254201b4c3df01099c14"
+  },
+  "favicon.ico": {
+   "from": "out/devex-roadmap.favicon.ico",
+   "sha": "daf45e77cfb7da450f0afc87e5829e38c0d238d0"
+  },
+  "apple-touch-icon.png": {
+   "from": "out/devex-roadmap.touch.png",
+   "sha": "69c424669a8b2cf3cb8e71dbe8284571e3d0f046"
+  }
+ },
+ "studio": {
+  "public/icon.svg": {
+   "from": "apps/small/studio.svg",
+   "sha": "b87af22727e9126b598433335067c38b84e00dbf"
+  }
+ },
+ "websites": {
+  "src/favicon.svg": {
+   "from": "apps/small/websites.svg",
+   "sha": "4641525e07ccecc367bd223167de1dc69bc1cfcf"
+  }
+ }
+}

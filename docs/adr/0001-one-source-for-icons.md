@@ -1,6 +1,6 @@
 # 0001. This repository is the one source of Flisk icons
 
-Status: Accepted (2026-12-22)
+Status: Accepted (2026-12-22). Points 2 and 3 are replaced by [0003](0003-icons-are-delivered-from-here.md).
 
 ## Context
 
