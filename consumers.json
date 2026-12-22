@@ -1,4 +1,9 @@
 {
+  "analytics": {
+    "files": {
+      "src/icon.js": "out/flisk-analytics.icon.js"
+    }
+  },
   "bot": {
     "files": {
       "src/icon.js": "out/bot.icon.js"

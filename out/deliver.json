@@ -1,4 +1,10 @@
 {
+ "analytics": {
+  "src/icon.js": {
+   "from": "out/flisk-analytics.icon.js",
+   "sha": "b15502e7aab3c3be65a9d2d00d2dc78f757568c6"
+  }
+ },
  "bot": {
   "src/icon.js": {
    "from": "out/bot.icon.js",
