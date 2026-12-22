@@ -40,3 +40,7 @@ jobs:
         run: python3 scripts/export-png.test.py
       - name: Check every icon is published in README.md
         run: python3 scripts/check_emoji_readme.py
+      - name: Test the icon drawings
+        run: node --test scripts/icons.test.mjs
+      - name: Check every icon file was built from its drawing
+        run: node scripts/build-icons.mjs --check
