@@ -4,7 +4,7 @@
 //   node scripts/build-icons.mjs --check    write nothing, fail when a file is missing or old (no rsvg-convert needed)
 // <folder>/<name>.svg on a white tile, <folder>/dark/<name>.svg on a black tile, <folder>/small/<name>.svg without a tile,
 // <folder>/png/<name>-{512,128,64,32}.png, and in out/ each other file that consumers.json asks for, with the list GEL delivers from (docs/adr/0003).
-import { execFile } from 'node:child_process';
+import { execFile, execFileSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { dirname } from 'node:path';
@@ -28,6 +28,9 @@ for (const folder of Object.keys(FOLDERS)) for (const file of readdirSync(folder
   if (!svgs[`${folder}/${file}`]) problems.push(`${folder}/${file} has no drawing in design/icons.mjs`);
 }
 
+// found by its full path, so another program with this name earlier in PATH is never run
+const RSVG = ['/usr/local/bin/rsvg-convert', '/opt/homebrew/bin/rsvg-convert', '/usr/bin/rsvg-convert'].find((f) => existsSync(f));
+if (!check && !RSVG) { console.error('rsvg-convert is needed: brew install librsvg'); process.exit(1); }
 // at most 6 drawings at the same time
 let free = 6;
 const queue = [];
@@ -39,7 +42,7 @@ const turn = async (job) => {
 const png = (svg, size, pad = 1) => {
   const art = Math.round(size * pad), edge = Math.round((size - art) / 2);
   return turn(() => new Promise((done, fail) => {
-    const run = execFile('rsvg-convert', ['--width', art, '--height', art, '--page-width', size, '--page-height', size, '--left', edge, '--top', edge].map(String), { encoding: 'buffer', maxBuffer: 1e8 }, (e, out) => (e ? fail(e) : done(out)));
+    const run = execFile(RSVG, ['--width', art, '--height', art, '--page-width', size, '--page-height', size, '--left', edge, '--top', edge].map(String), { encoding: 'buffer', maxBuffer: 1e8 }, (e, out) => (e ? fail(e) : done(out)));
     run.stdin.end(svg);
   }));
 };
@@ -95,11 +98,15 @@ for (const [repo, files] of Object.entries(consumers)) for (const [to, from] of 
   else problems.push(`consumers.json: ${repo} ${to} asks for ${from}, which this script does not build`);
 }
 /** What GEL reads: consumers with the git blob id of each file, so it sees what is old without a download. */
-const blob = (f) => { const data = readFileSync(f); return createHash('sha1').update(`blob ${data.length}\0`).update(data).digest('hex'); };
-const deliver = () => `${JSON.stringify(Object.fromEntries(Object.entries(consumers).map(([repo, files]) => [repo, Object.fromEntries(Object.entries(files).map(([to, from]) => [to, { from, sha: blob(from) }]))])), null, 1)}\n`;
+const gitIds = (list) => execFileSync('/usr/bin/git', ['hash-object', '--no-filters', '--stdin-paths'], { input: list.join('\n'), encoding: 'utf8' }).trim().split('\n');
+const deliver = () => {
+  const list = [...new Set(Object.values(consumers).flatMap((files) => Object.values(files)))], ids = gitIds(list);
+  const id = Object.fromEntries(list.map((f, i) => [f, ids[i]]));
+  return `${JSON.stringify(Object.fromEntries(Object.entries(consumers).map(([repo, files]) => [repo, Object.fromEntries(Object.entries(files).map(([to, from]) => [to, { from, sha: id[from] }]))])), null, 1)}\n`;
+};
 
 // The PNG, .icns and .ico files depend on the version of rsvg-convert, so --check compares the drawings they were made from.
-const stamp = `${createHash('sha256').update(JSON.stringify(svgs) + [...wanted].sort()).digest('hex')}\n`;
+const stamp = `${createHash('sha256').update(JSON.stringify(svgs) + [...wanted].sort((a, b) => a.localeCompare(b))).digest('hex')}\n`;
 if (check) {
   for (const [f, text] of Object.entries(svgs)) if (read(f) !== text) problems.push(`${f} is missing or old`);
   for (const f of [...pngs.map((p) => p[2]), ...wanted]) if (!existsSync(f)) problems.push(`${f} is missing`);
