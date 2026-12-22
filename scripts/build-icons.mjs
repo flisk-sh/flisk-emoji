@@ -68,6 +68,22 @@ const ico = async (svg, sizes) => {
   });
   return Buffer.concat([head, ...images]);
 };
+/** The icon as code, for a site that has no files, only a Worker. No dependencies, and the same text is valid JavaScript and TypeScript. */
+const code = async (name, icon) => {
+  const text = { ICON_SVG: iconSvg(name, icon, 'small').trim(), ICON_TILE_SVG: iconSvg(name, icon).trim() };
+  const image = { FAVICON_ICO_BASE64: await ico(iconSvg(name, icon, 'small'), [16, 32, 48]), TOUCH_PNG_BASE64: await png(iconSvg(name, icon, 'touch'), 180) };
+  return `// Delivered from flisk-sh/flisk-emoji (docs/adr/0003 there). Do not edit: change the drawing there.\n${Object.entries(text).map(([k, v]) => `export const ${k} = ${JSON.stringify(v)};\n`).join('')}${Object.entries(image).map(([k, v]) => `export const ${k} = '${v.toString('base64')}';\n`).join('')}`;
+};
+const code512 = async (name, icon) => `// Delivered from flisk-sh/flisk-emoji (docs/adr/0003 there). Do not edit: change the drawing there.\nexport const ICON_512_PNG_BASE64 = '${(await png(iconSvg(name, icon), 512)).toString('base64')}';\n`;
+/** Every file a website serves for its icon, as one code file, for a site that embeds its files in the code. */
+const codeSet = async (name, icon) => {
+  const small = iconSvg(name, icon, 'small'), tile = iconSvg(name, icon), touch = iconSvg(name, icon, 'touch');
+  const files = [
+    ['favicon.ico', 'image/x-icon', await ico(small, [16, 32, 48])], ['icon.svg', 'image/svg+xml', Buffer.from(small)], ['apple-touch-icon.png', 'image/png', await png(touch, 180)],
+    ['icon-192.png', 'image/png', await png(tile, 192)], ['icon-512.png', 'image/png', await png(tile, 512)], ['icon-maskable-512.png', 'image/png', await png(touch, 512)],
+  ];
+  return `// Delivered from flisk-sh/flisk-emoji (docs/adr/0003 there). Do not edit: change the drawing there.\nexport const ICONS: Record<string, { type: string; base64: string }> = {\n${files.map(([f, type, data]) => `\t${JSON.stringify(f)}: {\n\t\ttype: ${JSON.stringify(type)},\n\t\tbase64:\n\t\t\t"${data.toString('base64')}",\n\t},\n`).join('')}};\n`;
+};
 // what a consumer may ask for as out/<name>.<kind>
 const KINDS = {
   icns: (name, icon) => icns(iconSvg(name, icon, 'mac')),
@@ -75,7 +91,9 @@ const KINDS = {
   'favicon.ico': (name, icon) => ico(iconSvg(name, icon, 'small'), [16, 32, 48]),
   'touch.png': (name, icon) => png(iconSvg(name, icon, 'touch'), 180),
   '192.png': (name, icon) => png(iconSvg(name, icon), 192),
-  'mac-1024.svg': (name, icon) => iconSvg(name, icon, 'mac'),
+  'touch.svg': (name, icon) => iconSvg(name, icon, 'touch'), // a full square, for a repository that makes its own sizes
+  'icon-set.ts': codeSet,
+  'icon.js': code, 'icon.ts': code, 'icon-512.js': code512, 'icon-512.ts': code512,
 };
 const everyIcon = Object.assign({}, ...Object.values(FOLDERS));
 // consumers.json, file by file: { repo: { path there: path here } }

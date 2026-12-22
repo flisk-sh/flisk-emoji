@@ -11,10 +11,18 @@
       "site/favicon.svg": "apps/small/cilytics.svg"
     }
   },
+  "citable": {
+    "files": {
+      "services/app/web/src/icons.generated.ts": "out/citable.icon-set.ts",
+      "plugins/ai-search-checker/.claude-plugin/icon.png": "apps/png/citable-512.png"
+    }
+  },
   "code": {
     "files": {
       "mac/icon/AppIcon.icns": "out/code.icns",
-      "website/public/site/media/icon.svg": "apps/code.svg"
+      "website/public/site/media/icon.svg": "apps/code.svg",
+      "mac/resources/browser.png": "apps/png/flisk-browser-128.png",
+      "mac/resources/code.png": "apps/png/code-128.png"
     }
   },
   "command-comparer": {
@@ -36,6 +44,11 @@
       "services/app/web/public/icon.svg": "apps/flisk-inference.svg",
       "services/app/web/public/favicon.ico": "out/flisk-inference.favicon.ico",
       "services/app/web/public/apple-touch-icon.png": "out/flisk-inference.touch.png"
+    }
+  },
+  "flisk-tools": {
+    "files": {
+      "services/app/web/src/icons.generated.ts": "out/flisk-tools.icon-set.ts"
     }
   },
   "flisk.si": {
@@ -110,6 +123,7 @@
   },
   "fliskos": {
     "files": {
+      "public/logo.svg": "apps/small/fliskos.svg",
       "macos/AppIcon.icns": "out/fliskos.icns",
       "windows/AppIcon.ico": "out/fliskos.app.ico",
       "website/public/logo.svg": "apps/fliskos.svg",
@@ -119,14 +133,80 @@
       "website/public/icon-192.png": "out/fliskos.192.png"
     }
   },
+  "founder": {
+    "files": {
+      "src/icon.js": "out/founder.icon.js"
+    }
+  },
   "games": {
     "files": {
       "public/favicon.svg": "apps/small/games.svg"
     }
   },
+  "gardener": {
+    "files": {
+      "src/icon.js": "out/gardener.icon.js"
+    }
+  },
+  "grow": {
+    "files": {
+      "src/icon.js": "out/grow.icon.js"
+    }
+  },
+  "helpdock": {
+    "files": {
+      "services/agents/agent/src/icons.generated.ts": "out/helpdock.icon-set.ts"
+    }
+  },
+  "host": {
+    "files": {
+      "src/icon.js": "out/host.icon.js"
+    }
+  },
+  "jobs": {
+    "files": {
+      "src/icon.ts": "out/jobs.icon.ts",
+      "src/icon-512.ts": "out/jobs.icon-512.ts"
+    }
+  },
+  "library": {
+    "files": {
+      "src/icon.js": "out/library.icon.js",
+      "src/icon-512.js": "out/library.icon-512.js"
+    }
+  },
+  "maps": {
+    "files": {
+      "src/icon.js": "out/maps.icon.js",
+      "public/icon-512.png": "apps/png/maps-512.png",
+      "public/favicon.ico": "out/maps.favicon.ico"
+    }
+  },
+  "pages": {
+    "files": {
+      "services/app/web/src/icons.generated.ts": "out/put-my-page-online.icon-set.ts",
+      "plugins/put-my-page-online/.claude-plugin/icon.png": "apps/png/put-my-page-online-512.png"
+    }
+  },
   "platform": {
     "files": {
       "web/public/icon.svg": "apps/platform.svg"
+    }
+  },
+  "ranker": {
+    "files": {
+      "src/icon.js": "out/ranker.icon.js"
+    }
+  },
+  "readme-diagram": {
+    "files": {
+      "src/icon.js": "out/readme-diagram.icon.js"
+    }
+  },
+  "readme-score": {
+    "files": {
+      "services/app/web/src/icons.generated.ts": "out/readme-checker.icon-set.ts",
+      "plugins/readme-checker/.claude-plugin/icon.png": "apps/png/readme-checker-512.png"
     }
   },
   "roadmap": {
@@ -136,9 +216,41 @@
       "apple-touch-icon.png": "out/devex-roadmap.touch.png"
     }
   },
+  "run-my-agents": {
+    "files": {
+      "mac/icon/AppIcon.icns": "out/run-my-agents.icns",
+      "services/app/web/src/icons.generated.ts": "out/run-my-agents.icon-set.ts",
+      "docs/favicon.svg": "apps/small/run-my-agents.svg"
+    }
+  },
+  "search": {
+    "files": {
+      "src/icon.js": "out/search.icon.js",
+      "src/icon-512.js": "out/search.icon-512.js"
+    }
+  },
   "studio": {
     "files": {
       "public/icon.svg": "apps/small/studio.svg"
+    }
+  },
+  "translate": {
+    "files": {
+      "src/icon.js": "out/translate.icon.js",
+      "src/icon-512.js": "out/translate.icon-512.js"
+    }
+  },
+  "videos": {
+    "files": {
+      "src/icon.js": "out/videos.icon.js",
+      "src/icon-512.js": "out/videos.icon-512.js"
+    }
+  },
+  "voto": {
+    "files": {
+      "public/icon.svg": "apps/small/voto.svg",
+      "public/favicon.ico": "out/voto.favicon.ico",
+      "public/apple-touch-icon.png": "out/voto.touch.png"
     }
   },
   "websites": {

@@ -19,6 +19,16 @@
    "sha": "148bf10f91e0af361343fb265502f4010826abe8"
   }
  },
+ "citable": {
+  "services/app/web/src/icons.generated.ts": {
+   "from": "out/citable.icon-set.ts",
+   "sha": "473149a30f2e3f1151fa417fcd32353b91af223a"
+  },
+  "plugins/ai-search-checker/.claude-plugin/icon.png": {
+   "from": "apps/png/citable-512.png",
+   "sha": "0276927666c3d51f999b3762afd18eb391d67910"
+  }
+ },
  "code": {
   "mac/icon/AppIcon.icns": {
    "from": "out/code.icns",
@@ -27,6 +37,14 @@
   "website/public/site/media/icon.svg": {
    "from": "apps/code.svg",
    "sha": "ad48ba6ca603f2b19f20808e4e30608786bcb88c"
+  },
+  "mac/resources/browser.png": {
+   "from": "apps/png/flisk-browser-128.png",
+   "sha": "32aea8bc016568e083995b2f291a3b3067d6a7a9"
+  },
+  "mac/resources/code.png": {
+   "from": "apps/png/code-128.png",
+   "sha": "551b9db5ff5019e1801fc135ace29388be00e0e0"
   }
  },
  "command-comparer": {
@@ -69,6 +87,12 @@
   "services/app/web/public/apple-touch-icon.png": {
    "from": "out/flisk-inference.touch.png",
    "sha": "cbe56a5393a691e229b26fda569528db89a2279f"
+  }
+ },
+ "flisk-tools": {
+  "services/app/web/src/icons.generated.ts": {
+   "from": "out/flisk-tools.icon-set.ts",
+   "sha": "bcd498a1f3035038c3c9900eb016a65898bdf3ae"
   }
  },
  "flisk.si": {
@@ -322,6 +346,10 @@
   }
  },
  "fliskos": {
+  "public/logo.svg": {
+   "from": "apps/small/fliskos.svg",
+   "sha": "a241cd9600fc9d3fe6ed8e9db231da4e4622dade"
+  },
   "macos/AppIcon.icns": {
    "from": "out/fliskos.icns",
    "sha": "76ded14a88bcf193931829dda342166c7f46af03"
@@ -351,16 +379,112 @@
    "sha": "bf0608bbeee9799250712576c0b57af131504b84"
   }
  },
+ "founder": {
+  "src/icon.js": {
+   "from": "out/founder.icon.js",
+   "sha": "10ac0357eb880ddf3fb020a9fff86261cfe68772"
+  }
+ },
  "games": {
   "public/favicon.svg": {
    "from": "apps/small/games.svg",
    "sha": "79d3fa8761fbddcfb6529863de77ae8019b5e62b"
   }
  },
+ "gardener": {
+  "src/icon.js": {
+   "from": "out/gardener.icon.js",
+   "sha": "dd6d9dbaf7ea7941dc05560746adea118c77e35f"
+  }
+ },
+ "grow": {
+  "src/icon.js": {
+   "from": "out/grow.icon.js",
+   "sha": "19b802918a8741adfbc64a3bb86b7dd0e0637ea7"
+  }
+ },
+ "helpdock": {
+  "services/agents/agent/src/icons.generated.ts": {
+   "from": "out/helpdock.icon-set.ts",
+   "sha": "3f09454def910fea98fe97a92e433a3972e16da0"
+  }
+ },
+ "host": {
+  "src/icon.js": {
+   "from": "out/host.icon.js",
+   "sha": "2cce2b7030bbc49465d0c1a4410590a6daae4e9e"
+  }
+ },
+ "jobs": {
+  "src/icon.ts": {
+   "from": "out/jobs.icon.ts",
+   "sha": "ffc6eb202138cfa6b296ae319b3900019a3fdcc2"
+  },
+  "src/icon-512.ts": {
+   "from": "out/jobs.icon-512.ts",
+   "sha": "41892cd799a2585b16956ca6ad2be440ac58976d"
+  }
+ },
+ "library": {
+  "src/icon.js": {
+   "from": "out/library.icon.js",
+   "sha": "20bb1ffe287425e285911cca95206a405c6e3793"
+  },
+  "src/icon-512.js": {
+   "from": "out/library.icon-512.js",
+   "sha": "c7c5605a031d112b98269d6c64c70c523310d61c"
+  }
+ },
+ "maps": {
+  "src/icon.js": {
+   "from": "out/maps.icon.js",
+   "sha": "888406cf60cfdf4a37f3b0a50f461a0aac09dce5"
+  },
+  "public/icon-512.png": {
+   "from": "apps/png/maps-512.png",
+   "sha": "cb8d828d66825a55903a131e551152285c581e22"
+  },
+  "public/favicon.ico": {
+   "from": "out/maps.favicon.ico",
+   "sha": "17d36c63336036dde23519a2abb7cf14c452edf9"
+  }
+ },
+ "pages": {
+  "services/app/web/src/icons.generated.ts": {
+   "from": "out/put-my-page-online.icon-set.ts",
+   "sha": "ad63e17749e4702131550827f16863363808de4d"
+  },
+  "plugins/put-my-page-online/.claude-plugin/icon.png": {
+   "from": "apps/png/put-my-page-online-512.png",
+   "sha": "0e9627ae0fd030bb9b2762121796971d1e240da5"
+  }
+ },
  "platform": {
   "web/public/icon.svg": {
    "from": "apps/platform.svg",
    "sha": "92485fd423e35c815373a0437080acc4e3581e98"
+  }
+ },
+ "ranker": {
+  "src/icon.js": {
+   "from": "out/ranker.icon.js",
+   "sha": "d7a90c8cbc598e46fd3d2f32f040da3cc02a18d1"
+  }
+ },
+ "readme-diagram": {
+  "src/icon.js": {
+   "from": "out/readme-diagram.icon.js",
+   "sha": "846b6b53565898ae77a278dcaa7455ef29b47e6d"
+  }
+ },
+ "readme-score": {
+  "services/app/web/src/icons.generated.ts": {
+   "from": "out/readme-checker.icon-set.ts",
+   "sha": "313287366ea0507e27628b402cbfc5ec3a2f9269"
+  },
+  "plugins/readme-checker/.claude-plugin/icon.png": {
+   "from": "apps/png/readme-checker-512.png",
+   "sha": "245e2c8592f6d89153bb67e75bf380fc62ccc8cd"
   }
  },
  "roadmap": {
@@ -377,10 +501,68 @@
    "sha": "69c424669a8b2cf3cb8e71dbe8284571e3d0f046"
   }
  },
+ "run-my-agents": {
+  "mac/icon/AppIcon.icns": {
+   "from": "out/run-my-agents.icns",
+   "sha": "b4804e6b85bbec4b1fecb855cab4f8169359d3ec"
+  },
+  "services/app/web/src/icons.generated.ts": {
+   "from": "out/run-my-agents.icon-set.ts",
+   "sha": "d1a8b3645cf854095755fb051cf3750456cadd10"
+  },
+  "docs/favicon.svg": {
+   "from": "apps/small/run-my-agents.svg",
+   "sha": "715373ca2741e64a10ca635504ace5203f8231c3"
+  }
+ },
+ "search": {
+  "src/icon.js": {
+   "from": "out/search.icon.js",
+   "sha": "d5c8b6a16e640f692385fffb185cb76c3d118bd0"
+  },
+  "src/icon-512.js": {
+   "from": "out/search.icon-512.js",
+   "sha": "7b4866e9e3a02af294fee56c4b90dc9337542f5d"
+  }
+ },
  "studio": {
   "public/icon.svg": {
    "from": "apps/small/studio.svg",
    "sha": "b87af22727e9126b598433335067c38b84e00dbf"
+  }
+ },
+ "translate": {
+  "src/icon.js": {
+   "from": "out/translate.icon.js",
+   "sha": "e5a974f9cf7e4c54f9c55e7654026d20d1cfaa42"
+  },
+  "src/icon-512.js": {
+   "from": "out/translate.icon-512.js",
+   "sha": "0c262f46f87bb1006635b93e5843b3131e56ac79"
+  }
+ },
+ "videos": {
+  "src/icon.js": {
+   "from": "out/videos.icon.js",
+   "sha": "4431a8da015bc4c9aeabdddfd2d8678bff5561e1"
+  },
+  "src/icon-512.js": {
+   "from": "out/videos.icon-512.js",
+   "sha": "93a43a4ecaa351f92135d23ba3cea91cf977acb2"
+  }
+ },
+ "voto": {
+  "public/icon.svg": {
+   "from": "apps/small/voto.svg",
+   "sha": "6b15d5b1bdb53afadaca79251098687a3be4e6c7"
+  },
+  "public/favicon.ico": {
+   "from": "out/voto.favicon.ico",
+   "sha": "e0ac9be804cb9886a3b234cce6cd95ee94ad1641"
+  },
+  "public/apple-touch-icon.png": {
+   "from": "out/voto.touch.png",
+   "sha": "a1a7d6023112382ef0807a9e020bba35edc19f03"
   }
  },
  "websites": {

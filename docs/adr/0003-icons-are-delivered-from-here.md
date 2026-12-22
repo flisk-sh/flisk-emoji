@@ -8,7 +8,7 @@ One new icon had to be changed by hand in many places: flisk.si, the product's w
 
 ## Decision
 
-1. **This repository builds every file an app or a website needs:** SVG, PNG, `.icns` for macOS, `.ico` for Windows and browser tabs, and the phone icon. The files for other repositories are in `out/`.
+1. **This repository builds every file an app or a website needs:** SVG, PNG, `.icns` for macOS, `.ico` for Windows and browser tabs, the phone icon, and a code file (`icon.js` or `icon-set.ts`) for a site that keeps its images in its code. A site never has to build an icon after a delivery. The files for other repositories are in `out/`.
 2. **`consumers.json` says who gets what:** for each repository, the path there and the file here. Adding a product or a new place is a change to this one list.
 3. **GEL delivers.** The `icons` producer of the GEL job "Batch org changes" compares each listed path with this repository every 6 hours, and opens a pull request where one is old. It merges by itself when all checks pass.
 4. **A product keeps the delivered file and reads it.** It does not draw the icon again in its code, does not convert it, and does not load it from another site.
