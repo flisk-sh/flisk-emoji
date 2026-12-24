@@ -1137,176 +1137,176 @@
    "sha": "a6519ffa6d1966fa02c1256ce1c3b31cf74ffdbf"
   },
   "assets/img/products/flisk-inference.svg": {
-   "from": "apps/flisk-inference.svg",
-   "sha": "a64148d4dcc63ffc1d40079b2ade4bc4753eab4c"
+   "from": "apps/small/flisk-inference.svg",
+   "sha": "75ce4f004153866e0a71fd65c30dcb2d33b364d8"
   },
   "assets/img/products/flisk-cli.svg": {
-   "from": "apps/flisk-cli.svg",
-   "sha": "a5daa46879e996a9423bd1705289dfc824214276"
+   "from": "apps/small/flisk-cli.svg",
+   "sha": "4b99c061157168312b57d3558e4e2a75523a9799"
   },
   "assets/img/products/helpdock.svg": {
-   "from": "apps/helpdock.svg",
-   "sha": "1bd2086000494c74a0ad10ead935a78298479931"
+   "from": "apps/small/helpdock.svg",
+   "sha": "7b396b8704a1469cf0a460583b207fffb6723aab"
   },
   "assets/img/products/build-me-an-app.svg": {
-   "from": "apps/build-me-an-app.svg",
-   "sha": "b24e7a83ad23a51796bc08d84bbd16cc4d0b753e"
+   "from": "apps/small/build-me-an-app.svg",
+   "sha": "af969b5cb18d7d0e0d9a11e8dab055d994950a26"
   },
   "assets/img/products/put-my-page-online.svg": {
-   "from": "apps/put-my-page-online.svg",
-   "sha": "e0bcdb2160d197335e3cf722027c46cb30e3695f"
+   "from": "apps/small/put-my-page-online.svg",
+   "sha": "71d968e6425e4de5a24ef5d72d89ecbe3f26138f"
   },
   "assets/img/products/flisk-sandbox.svg": {
-   "from": "apps/flisk-sandbox.svg",
-   "sha": "d96456dfb4bf810e04b203ec89c76ef9907ddc5a"
+   "from": "apps/small/flisk-sandbox.svg",
+   "sha": "6fbdafd8e33de176bf417388ee107f59343cc055"
   },
   "assets/img/products/fleet.svg": {
-   "from": "apps/fleet.svg",
-   "sha": "a304b7253db3e32565feb7ad2a7fd0eb1cd03bc9"
+   "from": "apps/small/fleet.svg",
+   "sha": "56d97bee76bddf090a4003e8f5d2e5d6374eaac0"
   },
   "assets/img/products/readme-checker.svg": {
-   "from": "apps/readme-checker.svg",
-   "sha": "ea1297327e7cded66ee2b82586bc94191249638c"
+   "from": "apps/small/readme-checker.svg",
+   "sha": "cc9fb2148efb88aad19066bb134adbbb1570d117"
   },
   "assets/img/products/command-comparer.svg": {
-   "from": "apps/command-comparer.svg",
-   "sha": "4d8abfd41cc91c52dc7fe5a28350374e3d6885a9"
+   "from": "apps/small/command-comparer.svg",
+   "sha": "f3e7d5308cc00bba67e2822d11004069d3da5f1c"
   },
   "assets/img/products/run-my-agents.svg": {
-   "from": "apps/run-my-agents.svg",
-   "sha": "0f9cb1f9e4aaab74356215a6a4fa51853f3f19af"
+   "from": "apps/small/run-my-agents.svg",
+   "sha": "715373ca2741e64a10ca635504ace5203f8231c3"
   },
   "assets/img/products/golden-layers.svg": {
-   "from": "apps/golden-layers.svg",
-   "sha": "327251161d3b394eb3744e203b20d1b6aae0d133"
+   "from": "apps/small/golden-layers.svg",
+   "sha": "b81abad3a122daea910d1201f7bfab81c79f19d7"
   },
   "assets/img/products/flisk-tools.svg": {
-   "from": "apps/flisk-tools.svg",
-   "sha": "5bbc26f6c763f9a58ff86066f19a1a4adf2127de"
+   "from": "apps/small/flisk-tools.svg",
+   "sha": "3169e575152bf1067b45768146a4f17c409f079d"
   },
   "assets/img/products/flisk-analytics.svg": {
-   "from": "apps/flisk-analytics.svg",
-   "sha": "79e32c9b39c5365effd0234cf3d2cba0f1211441"
+   "from": "apps/small/flisk-analytics.svg",
+   "sha": "f0f777df3fb108c156a34e16539b09fb38a4a1c8"
   },
   "assets/img/products/citable.svg": {
-   "from": "apps/citable.svg",
-   "sha": "8e6c696bcd65010f3d21145efce6fe6da0679d87"
+   "from": "apps/small/citable.svg",
+   "sha": "e4864cd4cf16742b5664a5da5e7fcf2dc02dd46e"
   },
   "assets/img/products/personal-demos.svg": {
-   "from": "apps/personal-demos.svg",
-   "sha": "a4126f9806fa4b99b35181fad6095ec13d597135"
+   "from": "apps/small/personal-demos.svg",
+   "sha": "9df9046016addde8c93e730116b08f880d8bace5"
   },
   "assets/img/products/flisk-mcp.svg": {
-   "from": "apps/flisk-mcp.svg",
-   "sha": "bb8622a83bf983f5b68fd164cd11fb4867f92874"
+   "from": "apps/small/flisk-mcp.svg",
+   "sha": "fc775860834bdae232a9759bbe60f90230e5def6"
   },
   "assets/img/products/fliskos.svg": {
-   "from": "apps/fliskos.svg",
-   "sha": "35034e3b189bca4f62700e65170c5ae782ff0a90"
+   "from": "apps/small/fliskos.svg",
+   "sha": "a241cd9600fc9d3fe6ed8e9db231da4e4622dade"
   },
   "assets/img/products/devex-roadmap.svg": {
-   "from": "apps/devex-roadmap.svg",
-   "sha": "4e73c0a1b269e5deb6bd963da1d14c3e6ba5a837"
+   "from": "apps/small/devex-roadmap.svg",
+   "sha": "c4a4c5bdc7ed969c3369254201b4c3df01099c14"
   },
   "assets/img/products/flisk-agents.svg": {
-   "from": "apps/flisk-agents.svg",
-   "sha": "01039237fd14764ee8f16980e97b3a65b45e1f2c"
+   "from": "apps/small/flisk-agents.svg",
+   "sha": "2ce346d8de97b3244d3ffb6d19ffc11b6ab9a629"
   },
   "assets/img/site/benchmarks.svg": {
-   "from": "site/benchmarks.svg",
-   "sha": "cf031879ba6e41fd0450d157f80d0cb9e0b0bc23"
+   "from": "site/small/benchmarks.svg",
+   "sha": "a076c5a03f3c4b8d65cf3025c81bf5704ba73395"
   },
   "assets/img/site/security-contact.svg": {
-   "from": "site/security-contact.svg",
-   "sha": "ac971060ad180fccd50acf1875bbd0c5ef517b00"
+   "from": "site/small/security-contact.svg",
+   "sha": "bfb357475962f35e4575ddf391d87737c0b4f1e7"
   },
   "assets/img/site/why-flisk.svg": {
-   "from": "site/why-flisk.svg",
-   "sha": "f7018391ae74859734c130b279426b0b8adabfc3"
+   "from": "site/small/why-flisk.svg",
+   "sha": "55672f3c54463dd2c119099db0e1a042f08a3b20"
   },
   "assets/img/site/cut-the-cost-of-waiting.svg": {
-   "from": "site/cut-the-cost-of-waiting.svg",
-   "sha": "adcdf8ed18bf6e3eee39b881e74a0378232107b8"
+   "from": "site/small/cut-the-cost-of-waiting.svg",
+   "sha": "14589aacce31bb81ef0193369561222e097d8132"
   },
   "assets/img/site/field-notes.svg": {
-   "from": "site/field-notes.svg",
-   "sha": "21d75ac8ec183772bc36c0fdbc9e059b5878f049"
+   "from": "site/small/field-notes.svg",
+   "sha": "9c4c9ca17c28d22521331a7857500b07ba44abb0"
   },
   "assets/img/site/enterprise-license.svg": {
-   "from": "site/enterprise-license.svg",
-   "sha": "b9405f4b569cee27cc425372f63cf7ac13073468"
+   "from": "site/small/enterprise-license.svg",
+   "sha": "3e92974164126cd9ed25c53f8e24c0a7fd090f35"
   },
   "assets/img/site/flisk-with-helm.svg": {
-   "from": "site/flisk-with-helm.svg",
-   "sha": "ac38115567dd9658ba47c6be19558ca47b71b769"
+   "from": "site/small/flisk-with-helm.svg",
+   "sha": "16aaf4b3a3b0f0ea8b2ef93943161ad07a069833"
   },
   "assets/img/site/compare.svg": {
-   "from": "site/compare.svg",
-   "sha": "897fbed65de20188b5fbbf73b54b207b9e6a56e3"
+   "from": "site/small/compare.svg",
+   "sha": "6b79267be00ff345bbdc5224a9562e34cef39ec6"
   },
   "assets/img/site/does-flisk-fit.svg": {
-   "from": "site/does-flisk-fit.svg",
-   "sha": "42ec91e55b5a33282da8b72a5d463a5beb385484"
+   "from": "site/small/does-flisk-fit.svg",
+   "sha": "983d189025c39c7c93f955659bc953a38e877134"
   },
   "assets/img/site/faq.svg": {
-   "from": "site/faq.svg",
-   "sha": "8ef93f4c44c589c4203a62a1cc1776f8d6ebf5e4"
+   "from": "site/small/faq.svg",
+   "sha": "1d15a32982a1faa6b128070f0457349a399f88a2"
   },
   "assets/img/site/migrate-to-flisk.svg": {
-   "from": "site/migrate-to-flisk.svg",
-   "sha": "0ccd40ad167d43771f633b87e4706e24cb129a97"
+   "from": "site/small/migrate-to-flisk.svg",
+   "sha": "83367a2ff565560817309a520464a2cfdd4c5f04"
   },
   "assets/img/site/mit-license.svg": {
-   "from": "site/mit-license.svg",
-   "sha": "895375d91f8c02f3e5b23ca31bfc174a5ae59812"
+   "from": "site/small/mit-license.svg",
+   "sha": "fee51e80b350e04ada57daa9d92cb1d743a94147"
   },
   "assets/img/site/quickstart.svg": {
-   "from": "site/quickstart.svg",
-   "sha": "f9ec0fd650e48748b406a92a8949b3fc2410830c"
+   "from": "site/small/quickstart.svg",
+   "sha": "1db4272ac878e4578a7498ae21a70359b56c83e6"
   },
   "assets/img/site/docs.svg": {
-   "from": "site/docs.svg",
-   "sha": "9b8ab5664be7a2379076af6a3c8e00fff558b438"
+   "from": "site/small/docs.svg",
+   "sha": "a65f6ba437535a946211ef0475cc8b4434c009cd"
   },
   "assets/img/site/who-uses-flisk.svg": {
-   "from": "site/who-uses-flisk.svg",
-   "sha": "bb9a7214e1ac7c597531da55504d87f99427cab5"
+   "from": "site/small/who-uses-flisk.svg",
+   "sha": "820afbb0ebff0c4e3b72593424692fa5f5159269"
   },
   "assets/img/site/no-lock-in.svg": {
-   "from": "site/no-lock-in.svg",
-   "sha": "b48747dee1bf1d6173f2d1a88b4647d1e4f8783f"
+   "from": "site/small/no-lock-in.svg",
+   "sha": "09f42e6380701ae587447c10ef934bbfb39a9b6c"
   },
   "assets/img/site/claims-and-benchmarks.svg": {
-   "from": "site/claims-and-benchmarks.svg",
-   "sha": "86a24431a77df07cb09cb866648f987096346761"
+   "from": "site/small/claims-and-benchmarks.svg",
+   "sha": "36d53522b7a39c91a25584df822b70b84918051a"
   },
   "assets/img/examples/flisk-saas-starter.svg": {
-   "from": "examples/flisk-saas-starter.svg",
-   "sha": "c266249caf3c348623aa8950a20fb0d72d7b02ff"
+   "from": "examples/small/flisk-saas-starter.svg",
+   "sha": "6eb51167131396ff161ca58c73a65c440090747c"
   },
   "assets/img/examples/flisk-example.svg": {
-   "from": "examples/flisk-example.svg",
-   "sha": "0a4a6bedcb17709bf021e73277eb25dd550dc7fc"
+   "from": "examples/small/flisk-example.svg",
+   "sha": "ddd368fac68aa7cb2d81e3f356e1b898d3fd64f7"
   },
   "assets/img/examples/flisk-user-management.svg": {
-   "from": "examples/flisk-user-management.svg",
-   "sha": "3602676c76f91dfee49491c5721e8b9497e74469"
+   "from": "examples/small/flisk-user-management.svg",
+   "sha": "99057e2d283a617ec307cdef1dce553914e2ad2c"
   },
   "assets/img/examples/flisk-restaurant-example.svg": {
-   "from": "examples/flisk-restaurant-example.svg",
-   "sha": "1cb3132f3c7a0bd5831f92d715ffcfb6d8a688db"
+   "from": "examples/small/flisk-restaurant-example.svg",
+   "sha": "8afb92d6536abebe478f9826e14113d976210433"
   },
   "assets/img/examples/flisk-erp-system.svg": {
-   "from": "examples/flisk-erp-system.svg",
-   "sha": "9eefb6bf798cf22b568fe6703b758cfb0737efec"
+   "from": "examples/small/flisk-erp-system.svg",
+   "sha": "863976a0dd9a6f41858f563d0e6cb6f09c560422"
   },
   "assets/img/examples/flisk-ecommerce-example.svg": {
-   "from": "examples/flisk-ecommerce-example.svg",
-   "sha": "c616a12869d678f1f1df61ff457a145fde46025e"
+   "from": "examples/small/flisk-ecommerce-example.svg",
+   "sha": "3c648dadf120befbf948dcc84675e23fe5f70d68"
   },
   "assets/img/examples/flisk-auth-queue-email-example.svg": {
-   "from": "examples/flisk-auth-queue-email-example.svg",
-   "sha": "480810ff6a0ac15767a2b7863456fed257270b9e"
+   "from": "examples/small/flisk-auth-queue-email-example.svg",
+   "sha": "20a2d6ea0b836eedcf851ac46b77270c18e1aa12"
   }
  },
  "websites": {
