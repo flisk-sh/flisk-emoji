@@ -16,9 +16,31 @@
       "website/public/apple-touch-icon.png": "out/flisk-browser.touch.png"
     }
   },
+  "business": {
+    "files": {
+      "public/icon.svg": "apps/business.svg"
+    }
+  },
   "chat": {
     "files": {
-      "src/icon.js": "out/chat.icon.js"
+      "src/icon.js": "out/chat.icon.js",
+      "web/public/fleet.svg": "apps/small/fleet.svg",
+      "web/public/flisk-cli.svg": "apps/small/flisk-cli.svg",
+      "web/public/flisk-wolf.svg": "apps/small/flisk-wolf.svg"
+    },
+    "list": {
+      "path": "src/icon-list.js",
+      "names": {
+        "answer": "answer",
+        "app": "app",
+        "check": "check-page",
+        "fleet": "fleet",
+        "inference": "flisk-inference",
+        "system": "stack",
+        "video": "video",
+        "website": "website",
+        "wolf": "flisk-wolf"
+      }
     }
   },
   "cilytics": {
@@ -47,11 +69,42 @@
       "apple-touch-icon.png": "out/command-comparer.touch.png"
     }
   },
+  "comparer": {
+    "files": {
+      "assets/favicon.svg": "site/small/compare.svg",
+      "favicon.ico": "out/compare.favicon.ico",
+      "apple-touch-icon.png": "out/compare.touch.png"
+    }
+  },
   "control": {
     "files": {
       "resources/AppIcon.icns": "out/control.icns",
       "website/public/logo.svg": "apps/control.svg",
       "website/public/apple-touch-icon.png": "out/control.touch.png"
+    }
+  },
+  "create-flisk": {
+    "files": {
+      "public/favicon.svg": "apps/small/flisk-cli.svg",
+      "public/favicon.ico": "out/flisk-cli.favicon.ico",
+      "public/apple-touch-icon.png": "out/flisk-cli.touch.png"
+    }
+  },
+  "eol-check": {
+    "files": {
+      "public/favicon.svg": "apps/small/eol-check.svg",
+      "public/apple-touch-icon.png": "out/eol-check.touch.png",
+      "public/icon-512.png": "apps/png/eol-check-512.png",
+      "plugins/eol-check/.claude-plugin/icon.png": "apps/png/eol-check-512.png"
+    }
+  },
+  "failedci2claude": {
+    "files": {
+      "docs/favicon.svg": "apps/small/back-to-green.svg",
+      "docs/favicon.ico": "out/back-to-green.favicon.ico",
+      "docs/apple-touch-icon.png": "out/back-to-green.touch.png",
+      "docs/icon-192.png": "out/back-to-green.192.png",
+      "docs/icon-512.png": "apps/png/back-to-green-512.png"
     }
   },
   "fleet": {
@@ -67,9 +120,101 @@
       "services/app/web/public/apple-touch-icon.png": "out/flisk-inference.touch.png"
     }
   },
+  "flisk-marketplaces": {
+    "files": {
+      "openai/get-my-site-found-by-ai/assets/logo.png": "apps/png/citable-512.png",
+      "openai/improve-my-readme/assets/logo.png": "apps/png/readme-checker-512.png",
+      "openai/put-my-page-online/assets/logo.png": "apps/png/put-my-page-online-512.png"
+    }
+  },
+  "flisk-sh.github.io": {
+    "files": {
+      "favicon.svg": "apps/small/flisk-cli.svg",
+      "favicon.ico": "out/flisk-cli.favicon.ico",
+      "apple-touch-icon.png": "out/flisk-cli.touch.png"
+    }
+  },
+  "flisk-themes": {
+    "icons": {
+      "folder": "docs/design/icons",
+      "look": "small",
+      "names": [
+        "awesome",
+        "bot",
+        "browser",
+        "build-me-an-app",
+        "business",
+        "cfworker2browser",
+        "chat",
+        "checks",
+        "cilytics",
+        "citable",
+        "code",
+        "command-comparer",
+        "connectors",
+        "control",
+        "devex-roadmap",
+        "doc",
+        "download",
+        "emoji",
+        "example",
+        "fleet",
+        "flisk-analytics",
+        "flisk-browser",
+        "flisk-cli",
+        "flisk-export",
+        "flisk-import",
+        "flisk-inference",
+        "flisk-model",
+        "flisk-tools",
+        "flisk-wolf",
+        "fliskos",
+        "founder",
+        "games",
+        "gardener",
+        "gel",
+        "grow",
+        "helpdock",
+        "host",
+        "jobs",
+        "lab",
+        "learn-ai",
+        "library",
+        "live-preview",
+        "login",
+        "maps",
+        "package",
+        "personal-demos",
+        "platform",
+        "plugin",
+        "put-my-page-online",
+        "ranker",
+        "readme-checker",
+        "readme-diagram",
+        "run-my-agents",
+        "search",
+        "ship",
+        "skills",
+        "stack",
+        "studio",
+        "template",
+        "traces",
+        "translate",
+        "videos",
+        "voto",
+        "websites"
+      ]
+    }
+  },
   "flisk-tools": {
     "files": {
       "services/app/web/src/icons.generated.ts": "out/flisk-tools.icon-set.ts"
+    }
+  },
+  "flisk-video-factory": {
+    "files": {
+      "services/media/repo-previews/icons/citable.svg": "apps/citable.svg",
+      "services/media/repo-previews/icons/helpdock.svg": "apps/helpdock.svg"
     }
   },
   "flisk.si": {
@@ -81,6 +226,7 @@
         "bot",
         "browser",
         "build-me-an-app",
+        "business",
         "cfworker2browser",
         "chat",
         "checks",
@@ -197,15 +343,40 @@
       "src/icon-512.ts": "out/jobs.icon-512.ts"
     }
   },
+  "learn": {
+    "files": {
+      "web/assets/icons/containers.svg": "kinds/small/containers.svg",
+      "web/assets/icons/edge.svg": "kinds/small/edge.svg",
+      "web/assets/icons/first-code.svg": "kinds/small/first-code.svg",
+      "web/assets/icons/sandbox.svg": "apps/small/flisk-sandbox.svg",
+      "web/assets/icons/tilt.svg": "kinds/small/live-reload.svg"
+    }
+  },
   "library": {
     "files": {
       "src/icon.js": "out/library.icon.js",
       "src/icon-512.js": "out/library.icon-512.js"
     }
   },
+  "link-preview": {
+    "files": {
+      "public/favicon.svg": "apps/small/link-preview.svg",
+      "public/apple-touch-icon.png": "out/link-preview.touch.png",
+      "public/icon-512.png": "apps/png/link-preview-512.png",
+      "plugins/link-preview/.claude-plugin/icon.png": "apps/png/link-preview-512.png"
+    }
+  },
   "login": {
     "files": {
       "src/icon.js": "out/login.icon.js"
+    }
+  },
+  "mail-score": {
+    "files": {
+      "public/favicon.svg": "apps/small/mail-score.svg",
+      "public/apple-touch-icon.png": "out/mail-score.touch.png",
+      "public/icon-512.png": "apps/png/mail-score-512.png",
+      "plugins/mail-score/.claude-plugin/icon.png": "apps/png/mail-score-512.png"
     }
   },
   "maps": {
@@ -221,9 +392,22 @@
       "plugins/put-my-page-online/.claude-plugin/icon.png": "apps/png/put-my-page-online-512.png"
     }
   },
+  "pin-check": {
+    "files": {
+      "public/favicon.svg": "apps/small/pin-check.svg",
+      "public/apple-touch-icon.png": "out/pin-check.touch.png",
+      "public/icon-512.png": "apps/png/pin-check-512.png",
+      "plugins/pin-check/.claude-plugin/icon.png": "apps/png/pin-check-512.png"
+    }
+  },
   "platform": {
     "files": {
       "public/icon.svg": "apps/platform.svg"
+    }
+  },
+  "portal-template": {
+    "files": {
+      "public/icon.svg": "kinds/template.svg"
     }
   },
   "ranker": {
@@ -240,6 +424,14 @@
     "files": {
       "services/app/web/src/icons.generated.ts": "out/readme-checker.icon-set.ts",
       "plugins/readme-checker/.claude-plugin/icon.png": "apps/png/readme-checker-512.png"
+    }
+  },
+  "real-package": {
+    "files": {
+      "public/favicon.svg": "apps/small/real-package.svg",
+      "public/apple-touch-icon.png": "out/real-package.touch.png",
+      "public/icon-512.png": "apps/png/real-package-512.png",
+      "plugins/real-package/.claude-plugin/icon.png": "apps/png/real-package-512.png"
     }
   },
   "roadmap": {
@@ -294,6 +486,58 @@
       "public/icon.svg": "apps/small/voto.svg",
       "public/favicon.ico": "out/voto.favicon.ico",
       "public/apple-touch-icon.png": "out/voto.touch.png"
+    }
+  },
+  "website": {
+    "files": {
+      "favicon.svg": "apps/small/flisk-cli.svg",
+      "favicon.ico": "out/flisk-cli.favicon.ico",
+      "favicon-16x16.png": "out/flisk-cli.16.png",
+      "favicon-32x32.png": "out/flisk-cli.32.png",
+      "apple-touch-icon.png": "out/flisk-cli.touch.png",
+      "assets/img/products/flisk-inference.svg": "apps/flisk-inference.svg",
+      "assets/img/products/flisk-cli.svg": "apps/flisk-cli.svg",
+      "assets/img/products/helpdock.svg": "apps/helpdock.svg",
+      "assets/img/products/build-me-an-app.svg": "apps/build-me-an-app.svg",
+      "assets/img/products/put-my-page-online.svg": "apps/put-my-page-online.svg",
+      "assets/img/products/flisk-sandbox.svg": "apps/flisk-sandbox.svg",
+      "assets/img/products/fleet.svg": "apps/fleet.svg",
+      "assets/img/products/readme-checker.svg": "apps/readme-checker.svg",
+      "assets/img/products/command-comparer.svg": "apps/command-comparer.svg",
+      "assets/img/products/run-my-agents.svg": "apps/run-my-agents.svg",
+      "assets/img/products/golden-layers.svg": "apps/golden-layers.svg",
+      "assets/img/products/flisk-tools.svg": "apps/flisk-tools.svg",
+      "assets/img/products/flisk-analytics.svg": "apps/flisk-analytics.svg",
+      "assets/img/products/citable.svg": "apps/citable.svg",
+      "assets/img/products/personal-demos.svg": "apps/personal-demos.svg",
+      "assets/img/products/flisk-mcp.svg": "apps/flisk-mcp.svg",
+      "assets/img/products/fliskos.svg": "apps/fliskos.svg",
+      "assets/img/products/devex-roadmap.svg": "apps/devex-roadmap.svg",
+      "assets/img/products/flisk-agents.svg": "apps/flisk-agents.svg",
+      "assets/img/site/benchmarks.svg": "site/benchmarks.svg",
+      "assets/img/site/security-contact.svg": "site/security-contact.svg",
+      "assets/img/site/why-flisk.svg": "site/why-flisk.svg",
+      "assets/img/site/cut-the-cost-of-waiting.svg": "site/cut-the-cost-of-waiting.svg",
+      "assets/img/site/field-notes.svg": "site/field-notes.svg",
+      "assets/img/site/enterprise-license.svg": "site/enterprise-license.svg",
+      "assets/img/site/flisk-with-helm.svg": "site/flisk-with-helm.svg",
+      "assets/img/site/compare.svg": "site/compare.svg",
+      "assets/img/site/does-flisk-fit.svg": "site/does-flisk-fit.svg",
+      "assets/img/site/faq.svg": "site/faq.svg",
+      "assets/img/site/migrate-to-flisk.svg": "site/migrate-to-flisk.svg",
+      "assets/img/site/mit-license.svg": "site/mit-license.svg",
+      "assets/img/site/quickstart.svg": "site/quickstart.svg",
+      "assets/img/site/docs.svg": "site/docs.svg",
+      "assets/img/site/who-uses-flisk.svg": "site/who-uses-flisk.svg",
+      "assets/img/site/no-lock-in.svg": "site/no-lock-in.svg",
+      "assets/img/site/claims-and-benchmarks.svg": "site/claims-and-benchmarks.svg",
+      "assets/img/examples/flisk-saas-starter.svg": "examples/flisk-saas-starter.svg",
+      "assets/img/examples/flisk-example.svg": "examples/flisk-example.svg",
+      "assets/img/examples/flisk-user-management.svg": "examples/flisk-user-management.svg",
+      "assets/img/examples/flisk-restaurant-example.svg": "examples/flisk-restaurant-example.svg",
+      "assets/img/examples/flisk-erp-system.svg": "examples/flisk-erp-system.svg",
+      "assets/img/examples/flisk-ecommerce-example.svg": "examples/flisk-ecommerce-example.svg",
+      "assets/img/examples/flisk-auth-queue-email-example.svg": "examples/flisk-auth-queue-email-example.svg"
     }
   },
   "websites": {

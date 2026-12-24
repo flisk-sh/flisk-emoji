@@ -84,12 +84,16 @@ const codeSet = async (name, icon) => {
   ];
   return `// Delivered from flisk-sh/flisk-emoji (docs/adr/0003 there). Do not edit: change the drawing there.\nexport const ICONS: Record<string, { type: string; base64: string }> = {\n${files.map(([f, type, data]) => `\t${JSON.stringify(f)}: {\n\t\ttype: ${JSON.stringify(type)},\n\t\tbase64:\n\t\t\t"${data.toString('base64')}",\n\t},\n`).join('')}};\n`;
 };
+/** Several icons as code, { name there: SVG }, for a site that puts them into its page. */
+const codeList = (names) => `// Delivered from flisk-sh/flisk-emoji (docs/adr/0003 there). Do not edit: change the drawing there.\nexport const ICON_LIST = ${JSON.stringify(Object.fromEntries(Object.entries(names).map(([as, name]) => [as, iconSvg(name, everyIcon[name], 'small').trim()])), null, 2)};\n`;
 // what a consumer may ask for as out/<name>.<kind>
 const KINDS = {
   icns: (name, icon) => icns(iconSvg(name, icon, 'mac')),
   'app.ico': (name, icon) => ico(iconSvg(name, icon), [16, 32, 48, 256]),
   'favicon.ico': (name, icon) => ico(iconSvg(name, icon, 'small'), [16, 32, 48]),
   'touch.png': (name, icon) => png(iconSvg(name, icon, 'touch'), 180),
+  '16.png': (name, icon) => png(iconSvg(name, icon, 'small'), 16),
+  '32.png': (name, icon) => png(iconSvg(name, icon, 'small'), 32),
   '192.png': (name, icon) => png(iconSvg(name, icon), 192),
   'touch.svg': (name, icon) => iconSvg(name, icon, 'touch'), // a full square, for a repository that makes its own sizes
   'icon-set.ts': codeSet,
@@ -97,9 +101,14 @@ const KINDS = {
 };
 const everyIcon = Object.assign({}, ...Object.values(FOLDERS));
 // consumers.json, file by file: { repo: { path there: path here } }
-const consumers = {};
-for (const [repo, { files = {}, icons }] of Object.entries(JSON.parse(readFileSync('consumers.json', 'utf8')))) {
+const consumers = {}, lists = {};
+for (const [repo, { files = {}, icons, list: codes }] of Object.entries(JSON.parse(readFileSync('consumers.json', 'utf8')))) {
   const list = { ...files };
+  if (codes) {
+    const unknown = Object.values(codes.names).filter((name) => !everyIcon[name]);
+    if (unknown.length) problems.push(`consumers.json: ${repo} asks for ${unknown.join(', ')}, not in design/icons.mjs`);
+    else { list[codes.path] = `out/${repo}.icon-list.js`; lists[list[codes.path]] = codeList(codes.names); }
+  }
   for (const name of icons?.names ?? []) {
     const folder = Object.keys(FOLDERS).find((f) => FOLDERS[f][name]);
     if (folder) list[`${icons.folder}/${name}.svg`] = `${folder}/${icons.look === 'tile' ? '' : `${icons.look}/`}${name}.svg`;
@@ -110,7 +119,7 @@ for (const [repo, { files = {}, icons }] of Object.entries(JSON.parse(readFileSy
 const pngs = Object.keys(svgs).filter((f) => f.split('/').length === 2).flatMap((f) => [512, 128, 64, 32].map((size) => [f, size, f.replace('/', '/png/').replace('.svg', `-${size}.png`)]));
 const wanted = new Set();
 for (const [repo, files] of Object.entries(consumers)) for (const [to, from] of Object.entries(files)) {
-  if (svgs[from] || pngs.some((p) => p[2] === from)) continue;
+  if (svgs[from] || lists[from] || pngs.some((p) => p[2] === from)) continue;
   const m = /^out\/([a-z0-9-]+)\.(.+)$/.exec(from);
   if (m && everyIcon[m[1]] && KINDS[m[2]]) wanted.add(from);
   else problems.push(`consumers.json: ${repo} ${to} asks for ${from}, which this script does not build`);
@@ -123,22 +132,35 @@ const deliver = () => {
   return `${JSON.stringify(Object.fromEntries(Object.entries(consumers).map(([repo, files]) => [repo, Object.fromEntries(Object.entries(files).map(([to, from]) => [to, { from, sha: id[from] }]))])), null, 1)}\n`;
 };
 
+/** out/old.json: the git blob id of every icon file that was replaced, and the path that replaced it. GEL finds forgotten copies with it (docs/adr/0004). */
+const published = [...Object.keys(svgs), ...pngs.map((p) => p[2])].filter((f) => existsSync(f));
+const before = check ? {} : Object.fromEntries(gitIds(published).map((id, i) => [published[i], id]));
+const retire = () => {
+  const old = JSON.parse(read('out/old.json') ?? '{}'), now = gitIds(published);
+  published.forEach((f, i) => { if (before[f] !== now[i]) old[before[f]] = f; });
+  for (const id of now) delete old[id]; // a drawing that came back is current
+  return `${JSON.stringify(Object.fromEntries(Object.entries(old).sort(([a], [b]) => (a < b ? -1 : 1))), null, 1)}\n`;
+};
+
 // The PNG, .icns and .ico files depend on the version of rsvg-convert, so --check compares the drawings they were made from.
 const stamp = `${createHash('sha256').update(JSON.stringify(svgs) + [...wanted].sort((a, b) => a.localeCompare(b))).digest('hex')}\n`;
 if (check) {
   for (const [f, text] of Object.entries(svgs)) if (read(f) !== text) problems.push(`${f} is missing or old`);
+  for (const [f, text] of Object.entries(lists)) if (read(f) !== text) problems.push(`${f} is missing or old`);
   for (const f of [...pngs.map((p) => p[2]), ...wanted]) if (!existsSync(f)) problems.push(`${f} is missing`);
   if (read('design/built.sha256') !== stamp) problems.push('the PNG, .icns and .ico files are older than the drawings');
   if (!problems.length && read('out/deliver.json') !== deliver()) problems.push('out/deliver.json is old');
+  for (const [id, f] of Object.entries(JSON.parse(read('out/old.json') ?? '{}'))) if (!existsSync(f)) problems.push(`out/old.json: ${id} points to ${f}, which is gone`);
   if (problems.length) problems.push('run: node scripts/build-icons.mjs');
 } else if (!problems.length) {
-  for (const [f, text] of Object.entries(svgs)) put(f, text);
+  for (const [f, text] of Object.entries({ ...svgs, ...lists })) put(f, text);
   await Promise.all([
     ...pngs.map(async ([f, size, to]) => put(to, await png(svgs[f], size))),
     ...[...wanted].map(async (f) => { const [, name, kind] = /^out\/([a-z0-9-]+)\.(.+)$/.exec(f); put(f, await KINDS[kind](name, everyIcon[name])); }),
   ]);
   put('design/built.sha256', stamp);
   put('out/deliver.json', deliver());
+  put('out/old.json', retire());
 }
 if (problems.length) { console.error(problems.join('\n')); process.exit(1); }
 console.log(`${Object.keys(everyIcon).length} icons, ${wanted.size} files for other repositories: ${check ? 'all current' : 'built'}`);
