@@ -84,8 +84,8 @@ const codeSet = async (name, icon) => {
   ];
   return `// Delivered from flisk-sh/flisk-emoji (docs/adr/0003 there). Do not edit: change the drawing there.\nexport const ICONS: Record<string, { type: string; base64: string }> = {\n${files.map(([f, type, data]) => `\t${JSON.stringify(f)}: {\n\t\ttype: ${JSON.stringify(type)},\n\t\tbase64:\n\t\t\t"${data.toString('base64')}",\n\t},\n`).join('')}};\n`;
 };
-/** Several icons as code, { name there: SVG }, for a site that puts them into its page. */
-const codeList = (names) => `// Delivered from flisk-sh/flisk-emoji (docs/adr/0003 there). Do not edit: change the drawing there.\nexport const ICON_LIST = ${JSON.stringify(Object.fromEntries(Object.entries(names).map(([as, name]) => [as, iconSvg(name, everyIcon[name], 'small').trim()])), null, 2)};\n`;
+/** Several icons as code, { name there: SVG }, for a site that puts them into its page next to a label. So they have no name to read out. */
+const codeList = (names) => `// Delivered from flisk-sh/flisk-emoji (docs/adr/0003 there). Do not edit: change the drawing there.\nexport const ICON_LIST = ${JSON.stringify(Object.fromEntries(Object.entries(names).map(([as, name]) => [as, iconSvg(name, everyIcon[name], 'small').trim().replace(/ role="img" aria-label="[^"]*"/, '')])), null, 2)};\n`;
 // what a consumer may ask for as out/<name>.<kind>
 const KINDS = {
   icns: (name, icon) => icns(iconSvg(name, icon, 'mac')),
