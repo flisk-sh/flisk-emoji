@@ -977,6 +977,30 @@
   "public/icon.svg": {
    "from": "apps/platform.svg",
    "sha": "92485fd423e35c815373a0437080acc4e3581e98"
+  },
+  "public/marks/connectors.svg": {
+   "from": "apps/small/connectors.svg",
+   "sha": "ce2911a7af41f499537e8f720b8734e2e75d64a4"
+  },
+  "public/marks/eol-check.svg": {
+   "from": "apps/small/eol-check.svg",
+   "sha": "4c0997369c13772f1734dd8e74dda2528ddd7f6e"
+  },
+  "public/marks/link-preview.svg": {
+   "from": "apps/small/link-preview.svg",
+   "sha": "237c2c247a5e085eadadd6161d4008e52254ef0c"
+  },
+  "public/marks/mail-score.svg": {
+   "from": "apps/small/mail-score.svg",
+   "sha": "ce1830a0abf98cb5863796895a1426631f6dd627"
+  },
+  "public/marks/pin-check.svg": {
+   "from": "apps/small/pin-check.svg",
+   "sha": "f690286e00ebc6621bc776b63a868988623d0b9d"
+  },
+  "public/marks/ship.svg": {
+   "from": "apps/small/ship.svg",
+   "sha": "dacc8d359e8bac0ef434fb59a3fd1e6a61646a2c"
   }
  },
  "portal-template": {
