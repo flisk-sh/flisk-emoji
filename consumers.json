@@ -402,7 +402,13 @@
   },
   "platform": {
     "files": {
-      "public/icon.svg": "apps/platform.svg"
+      "public/icon.svg": "apps/platform.svg",
+      "public/marks/connectors.svg": "apps/small/connectors.svg",
+      "public/marks/eol-check.svg": "apps/small/eol-check.svg",
+      "public/marks/link-preview.svg": "apps/small/link-preview.svg",
+      "public/marks/mail-score.svg": "apps/small/mail-score.svg",
+      "public/marks/pin-check.svg": "apps/small/pin-check.svg",
+      "public/marks/ship.svg": "apps/small/ship.svg"
     }
   },
   "portal-template": {
