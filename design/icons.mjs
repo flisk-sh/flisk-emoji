@@ -34,6 +34,9 @@ export const apps = {
   'devex-roadmap': ['teal', s('M36 92c56 0 4 -58 60 -58', 10, 'teal') + dot(96, 34, 15, 'sun'), ci(38, 88, 24), dot(38, 88, 7.5)],
   'eol-check': ['teal', s('M42 14v18M80 14v18', 9, 'violet') + f(rr(18, 24, 86, 76, 17), 'teal') + s('M36 50h50', 6, '#fff'), ci(84, 82, 28), s('M84 66v17l11 7', 7)],
   fleet: ['green', f(rr(50, 20, 56, 24, 12), 'green') + f(rr(22, 84, 56, 24, 12), 'teal'), rr(18, 46, 92, 36, 15), dot(36, 64, 5.5) + s('M54 64h38', 6)],
+  // the bolt in the same two tiles as Flisk CLI: flisk.si and flisk.sh are the two front doors
+  flisk: ['green', f(rr(42, 24, 62, 54, 16), 'green'), rr(22, 42, 72, 60, 17), `<path d="${bolt(57, 72, 48)}" fill="INK"/>`],
+  'flisk-ads': ['violet', f(rr(46, 20, 62, 50, 15), 'violet'), rr(20, 44, 72, 60, 17), s('M36 66h36M64 57l9 9l-9 9M76 86H40M48 77l-9 9l9 9', 5.5)],
   'flisk-agents': ['violet', f(rr(50, 22, 56, 48, 17), 'rose') + dot(68, 40, 4.5, '#fff') + dot(88, 40, 4.5, '#fff'), rr(20, 44, 66, 58, 20), dot(42, 69, 5.6) + dot(64, 69, 5.6) + s('M46 85h14', 5.5)],
   'flisk-analytics': ['teal', f(rr(76, 22, 28, 82, 12), 'teal') + f(rr(24, 66, 34, 38, 12), 'violet'), rr(47, 44, 38, 60, 14), ''],
   'flisk-browser': ['blue', wheel(), ci(64, 64, 32), f(bolt(64, 64, 38), 'green')],

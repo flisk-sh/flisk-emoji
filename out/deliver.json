@@ -1,4 +1,18 @@
 {
+ "ads": {
+  "public/icon.svg": {
+   "from": "apps/small/flisk-ads.svg",
+   "sha": "ce352ae5a9bb78f2ee4649a77ce7a020b4ce601f"
+  },
+  "public/favicon.ico": {
+   "from": "out/flisk-ads.favicon.ico",
+   "sha": "132f12463fcb55320879db09ea075312e1e52e73"
+  },
+  "public/apple-touch-icon.png": {
+   "from": "out/flisk-ads.touch.png",
+   "sha": "6c60bcbb35d9076999e927d79566ab3d51037424"
+  }
+ },
  "analytics": {
   "src/icon.js": {
    "from": "out/flisk-analytics.icon.js",
@@ -23,12 +37,20 @@
   "website/public/apple-touch-icon.png": {
    "from": "out/flisk-browser.touch.png",
    "sha": "5285382c22337bca14c20b4123df49ab1b699a79"
+  },
+  "website/public/favicon.ico": {
+   "from": "out/flisk-browser.favicon.ico",
+   "sha": "f4a437e1ba8eaf0f5806a6387e0148fab3903800"
   }
  },
  "business": {
   "public/icon.svg": {
    "from": "apps/business.svg",
    "sha": "4b01fb387d05117c523887b377eae39fa2018275"
+  },
+  "public/favicon.ico": {
+   "from": "out/business.favicon.ico",
+   "sha": "de85709d32f14aa984dbd33e62e4b8c9ab21a5ce"
   }
  },
  "chat": {
@@ -57,6 +79,10 @@
   "site/favicon.svg": {
    "from": "apps/small/cilytics.svg",
    "sha": "148bf10f91e0af361343fb265502f4010826abe8"
+  },
+  "site/favicon.ico": {
+   "from": "out/cilytics.favicon.ico",
+   "sha": "b126573487226e7d3aba75ca0e63194a9821fcbf"
   }
  },
  "citable": {
@@ -127,6 +153,10 @@
   "website/public/apple-touch-icon.png": {
    "from": "out/control.touch.png",
    "sha": "26270d462a7dad52f3dcf39e5e307c1a2ade938e"
+  },
+  "website/public/favicon.ico": {
+   "from": "out/control.favicon.ico",
+   "sha": "528a18714e6f47487ad42140bc44c8e62bfe8bb0"
   }
  },
  "create-flisk": {
@@ -191,6 +221,22 @@
   "src/icon-512.js": {
    "from": "out/fleet.icon-512.js",
    "sha": "304a2d48da41a43c331e6ce453897e2ea9ab0435"
+  }
+ },
+ "flisk-cli": {
+  "workers/app-builder-mcp/src/icon.js": {
+   "from": "out/build-me-an-app.icon.js",
+   "sha": "d91340e7bc90e5bfb871baf66a4827591d6c0b25"
+  },
+  "workers/app-builder-mcp/src/icon-512.js": {
+   "from": "out/build-me-an-app.icon-512.js",
+   "sha": "e5be1abf8556f2e8cb58d584a238a137eccbd84d"
+  }
+ },
+ "flisk-demo-worker": {
+  "src/icon.js": {
+   "from": "out/personal-demos.icon.js",
+   "sha": "a8b504fb7ad20ccee5da7c72f657ca68583e82fc"
   }
  },
  "flisk-inference": {
@@ -510,6 +556,22 @@
   }
  },
  "flisk.si": {
+  "favicon.ico": {
+   "from": "out/flisk.favicon.ico",
+   "sha": "e1ef30b673e78f5ca5262ee95f94402fbb8b807f"
+  },
+  "assets/favicon.svg": {
+   "from": "apps/small/flisk.svg",
+   "sha": "6a54e631c949422410da8399f0c19308ef8ff339"
+  },
+  "icon-192.png": {
+   "from": "out/flisk.192.png",
+   "sha": "5683c6c26cfac09c70a9c17c40c07da175de36fd"
+  },
+  "apple-touch-icon.png": {
+   "from": "out/flisk.touch.png",
+   "sha": "48cd534abeae93a7f28aa20cf56cc0bced7045d8"
+  },
   "assets/icons/awesome.svg": {
    "from": "kinds/small/awesome.svg",
    "sha": "dadf685dc39a7747cf149380deaec204056119ed"
@@ -807,6 +869,10 @@
   "public/favicon.svg": {
    "from": "apps/small/games.svg",
    "sha": "79d3fa8761fbddcfb6529863de77ae8019b5e62b"
+  },
+  "public/favicon.ico": {
+   "from": "out/games.favicon.ico",
+   "sha": "eba0acc62f0f9534f84a9beb1b18e51c8b197f73"
   }
  },
  "gardener": {
@@ -877,6 +943,10 @@
   "web/assets/icons/tilt.svg": {
    "from": "kinds/small/live-reload.svg",
    "sha": "c8502f5fc2fa741e4c00906221911d94dbcde651"
+  },
+  "src/icon.js": {
+   "from": "out/learn-ai.icon.js",
+   "sha": "ceb45da36d9a772d7ccb568736c85b23bf52ce97"
   }
  },
  "library": {
@@ -1001,6 +1071,10 @@
   "public/marks/ship.svg": {
    "from": "apps/small/ship.svg",
    "sha": "dacc8d359e8bac0ef434fb59a3fd1e6a61646a2c"
+  },
+  "public/favicon.ico": {
+   "from": "out/platform.favicon.ico",
+   "sha": "8524e9f95667f70b21b38b3686977dceec2d4f10"
   }
  },
  "portal-template": {
@@ -1097,6 +1171,14 @@
   "public/icon.svg": {
    "from": "apps/small/studio.svg",
    "sha": "b87af22727e9126b598433335067c38b84e00dbf"
+  },
+  "public/favicon.ico": {
+   "from": "out/studio.favicon.ico",
+   "sha": "ce7c9e0746aa1a6a017c980a679a360d0dc7e270"
+  },
+  "public/apple-touch-icon.png": {
+   "from": "out/studio.touch.png",
+   "sha": "132f5d2a7767c7668c2c5b964949ca72fdd55793"
   }
  },
  "traces": {
@@ -1331,6 +1413,10 @@
   "assets/img/examples/flisk-auth-queue-email-example.svg": {
    "from": "examples/small/flisk-auth-queue-email-example.svg",
    "sha": "20a2d6ea0b836eedcf851ac46b77270c18e1aa12"
+  },
+  "console/logo.svg": {
+   "from": "apps/small/fliskos.svg",
+   "sha": "a241cd9600fc9d3fe6ed8e9db231da4e4622dade"
   }
  },
  "websites": {

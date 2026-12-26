@@ -1,4 +1,11 @@
 {
+  "ads": {
+    "files": {
+      "public/icon.svg": "apps/small/flisk-ads.svg",
+      "public/favicon.ico": "out/flisk-ads.favicon.ico",
+      "public/apple-touch-icon.png": "out/flisk-ads.touch.png"
+    }
+  },
   "analytics": {
     "files": {
       "src/icon.js": "out/flisk-analytics.icon.js"
@@ -13,12 +20,14 @@
     "files": {
       "mac/Resources/AppIcon.icns": "out/flisk-browser.icns",
       "website/public/icon.svg": "apps/flisk-browser.svg",
-      "website/public/apple-touch-icon.png": "out/flisk-browser.touch.png"
+      "website/public/apple-touch-icon.png": "out/flisk-browser.touch.png",
+      "website/public/favicon.ico": "out/flisk-browser.favicon.ico"
     }
   },
   "business": {
     "files": {
-      "public/icon.svg": "apps/business.svg"
+      "public/icon.svg": "apps/business.svg",
+      "public/favicon.ico": "out/business.favicon.ico"
     }
   },
   "chat": {
@@ -45,7 +54,8 @@
   },
   "cilytics": {
     "files": {
-      "site/favicon.svg": "apps/small/cilytics.svg"
+      "site/favicon.svg": "apps/small/cilytics.svg",
+      "site/favicon.ico": "out/cilytics.favicon.ico"
     }
   },
   "citable": {
@@ -80,7 +90,8 @@
     "files": {
       "resources/AppIcon.icns": "out/control.icns",
       "website/public/logo.svg": "apps/control.svg",
-      "website/public/apple-touch-icon.png": "out/control.touch.png"
+      "website/public/apple-touch-icon.png": "out/control.touch.png",
+      "website/public/favicon.ico": "out/control.favicon.ico"
     }
   },
   "create-flisk": {
@@ -111,6 +122,17 @@
     "files": {
       "src/icon.js": "out/fleet.icon.js",
       "src/icon-512.js": "out/fleet.icon-512.js"
+    }
+  },
+  "flisk-cli": {
+    "files": {
+      "workers/app-builder-mcp/src/icon.js": "out/build-me-an-app.icon.js",
+      "workers/app-builder-mcp/src/icon-512.js": "out/build-me-an-app.icon-512.js"
+    }
+  },
+  "flisk-demo-worker": {
+    "files": {
+      "src/icon.js": "out/personal-demos.icon.js"
     }
   },
   "flisk-inference": {
@@ -218,6 +240,12 @@
     }
   },
   "flisk.si": {
+    "files": {
+      "favicon.ico": "out/flisk.favicon.ico",
+      "assets/favicon.svg": "apps/small/flisk.svg",
+      "icon-192.png": "out/flisk.192.png",
+      "apple-touch-icon.png": "out/flisk.touch.png"
+    },
     "icons": {
       "folder": "assets/icons",
       "look": "small",
@@ -307,7 +335,8 @@
   },
   "games": {
     "files": {
-      "public/favicon.svg": "apps/small/games.svg"
+      "public/favicon.svg": "apps/small/games.svg",
+      "public/favicon.ico": "out/games.favicon.ico"
     }
   },
   "gardener": {
@@ -349,7 +378,8 @@
       "web/assets/icons/edge.svg": "kinds/small/edge.svg",
       "web/assets/icons/first-code.svg": "kinds/small/first-code.svg",
       "web/assets/icons/sandbox.svg": "apps/small/flisk-sandbox.svg",
-      "web/assets/icons/tilt.svg": "kinds/small/live-reload.svg"
+      "web/assets/icons/tilt.svg": "kinds/small/live-reload.svg",
+      "src/icon.js": "out/learn-ai.icon.js"
     }
   },
   "library": {
@@ -408,7 +438,8 @@
       "public/marks/link-preview.svg": "apps/small/link-preview.svg",
       "public/marks/mail-score.svg": "apps/small/mail-score.svg",
       "public/marks/pin-check.svg": "apps/small/pin-check.svg",
-      "public/marks/ship.svg": "apps/small/ship.svg"
+      "public/marks/ship.svg": "apps/small/ship.svg",
+      "public/favicon.ico": "out/platform.favicon.ico"
     }
   },
   "portal-template": {
@@ -467,7 +498,9 @@
   },
   "studio": {
     "files": {
-      "public/icon.svg": "apps/small/studio.svg"
+      "public/icon.svg": "apps/small/studio.svg",
+      "public/favicon.ico": "out/studio.favicon.ico",
+      "public/apple-touch-icon.png": "out/studio.touch.png"
     }
   },
   "traces": {
@@ -543,7 +576,8 @@
       "assets/img/examples/flisk-restaurant-example.svg": "examples/small/flisk-restaurant-example.svg",
       "assets/img/examples/flisk-erp-system.svg": "examples/small/flisk-erp-system.svg",
       "assets/img/examples/flisk-ecommerce-example.svg": "examples/small/flisk-ecommerce-example.svg",
-      "assets/img/examples/flisk-auth-queue-email-example.svg": "examples/small/flisk-auth-queue-email-example.svg"
+      "assets/img/examples/flisk-auth-queue-email-example.svg": "examples/small/flisk-auth-queue-email-example.svg",
+      "console/logo.svg": "apps/small/fliskos.svg"
     }
   },
   "websites": {
