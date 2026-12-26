@@ -234,6 +234,7 @@
         "template",
         "traces",
         "translate",
+        "trends",
         "videos",
         "voto",
         "websites"
@@ -322,6 +323,7 @@
         "template",
         "traces",
         "translate",
+        "trends",
         "videos",
         "voto",
         "websites"
@@ -531,6 +533,12 @@
     "files": {
       "src/icon.js": "out/translate.icon.js",
       "src/icon-512.js": "out/translate.icon-512.js"
+    }
+  },
+  "trends": {
+    "files": {
+      "public/icon.svg": "apps/trends.svg",
+      "public/favicon.ico": "out/trends.favicon.ico"
     }
   },
   "videos": {

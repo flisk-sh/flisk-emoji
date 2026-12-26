@@ -546,6 +546,10 @@
    "from": "apps/small/translate.svg",
    "sha": "22293ec8d7c3a9b9664a58ebe003b68ee8c52989"
   },
+  "docs/design/icons/trends.svg": {
+   "from": "apps/small/trends.svg",
+   "sha": "f6237b3b3ff03b645774d28b322d7a4414300b2e"
+  },
   "docs/design/icons/videos.svg": {
    "from": "apps/small/videos.svg",
    "sha": "7a9c4a5160d341f2282dd2b370198722720640ec"
@@ -831,6 +835,10 @@
   "assets/icons/translate.svg": {
    "from": "apps/small/translate.svg",
    "sha": "22293ec8d7c3a9b9664a58ebe003b68ee8c52989"
+  },
+  "assets/icons/trends.svg": {
+   "from": "apps/small/trends.svg",
+   "sha": "f6237b3b3ff03b645774d28b322d7a4414300b2e"
   },
   "assets/icons/videos.svg": {
    "from": "apps/small/videos.svg",
@@ -1229,6 +1237,16 @@
   "src/icon-512.js": {
    "from": "out/translate.icon-512.js",
    "sha": "0c262f46f87bb1006635b93e5843b3131e56ac79"
+  }
+ },
+ "trends": {
+  "public/icon.svg": {
+   "from": "apps/trends.svg",
+   "sha": "88856bb545a2635feea6c916eaab20a8e18ab6ba"
+  },
+  "public/favicon.ico": {
+   "from": "out/trends.favicon.ico",
+   "sha": "5acd6a09153eb6376765c2797ba08bd8e111edd9"
   }
  },
  "videos": {
