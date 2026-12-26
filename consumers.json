@@ -1,4 +1,11 @@
 {
+  "account": {
+    "files": {
+      "public/favicon.svg": "apps/small/login.svg",
+      "public/favicon.ico": "out/login.favicon.ico",
+      "public/apple-touch-icon.png": "out/login.touch.png"
+    }
+  },
   "ads": {
     "files": {
       "public/icon.svg": "apps/small/flisk-ads.svg",
@@ -84,6 +91,11 @@
       "assets/favicon.svg": "site/small/compare.svg",
       "favicon.ico": "out/compare.favicon.ico",
       "apple-touch-icon.png": "out/compare.touch.png"
+    }
+  },
+  "connectors": {
+    "files": {
+      "worker/src/icon.js": "out/connectors.icon.js"
     }
   },
   "control": {
@@ -494,6 +506,13 @@
   "ship": {
     "files": {
       "src/icon.js": "out/ship.icon.js"
+    }
+  },
+  "skill-news": {
+    "files": {
+      "docs/favicon.svg": "kinds/small/skills.svg",
+      "docs/favicon.ico": "out/skills.favicon.ico",
+      "docs/apple-touch-icon.png": "out/skills.touch.png"
     }
   },
   "studio": {
