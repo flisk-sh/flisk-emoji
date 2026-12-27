@@ -1374,6 +1374,10 @@
    "from": "site/small/benchmarks.svg",
    "sha": "a076c5a03f3c4b8d65cf3025c81bf5704ba73395"
   },
+  "assets/img/site/stacks.svg": {
+   "from": "site/small/stacks.svg",
+   "sha": "1e77a1ddbfd8cfc1a98abca98c49e55abffa4f12"
+  },
   "assets/img/site/security-contact.svg": {
    "from": "site/small/security-contact.svg",
    "sha": "bfb357475962f35e4575ddf391d87737c0b4f1e7"
