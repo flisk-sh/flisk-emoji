@@ -608,7 +608,7 @@
       "console/logo.svg": "apps/small/fliskos.svg"
     }
   },
-  "websites": {
+  "awesome-ai-built-websites": {
     "files": {
       "src/favicon.svg": "apps/small/websites.svg"
     }
