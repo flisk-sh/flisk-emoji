@@ -1475,7 +1475,7 @@
    "sha": "a241cd9600fc9d3fe6ed8e9db231da4e4622dade"
   }
  },
- "websites": {
+ "awesome-ai-built-websites": {
   "src/favicon.svg": {
    "from": "apps/small/websites.svg",
    "sha": "4641525e07ccecc367bd223167de1dc69bc1cfcf"
