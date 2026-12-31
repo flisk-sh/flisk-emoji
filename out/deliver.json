@@ -668,6 +668,10 @@
    "from": "kinds/small/emoji.svg",
    "sha": "a54dfb15209b998f755ddf006a8c3cafbee2dde5"
   },
+  "assets/icons/eol-check.svg": {
+   "from": "apps/small/eol-check.svg",
+   "sha": "4c0997369c13772f1734dd8e74dda2528ddd7f6e"
+  },
   "assets/icons/example.svg": {
    "from": "kinds/small/example.svg",
    "sha": "1e886a7afb508fccbab4fb3f137b2548e2e75550"
@@ -699,6 +703,10 @@
   "assets/icons/flisk-inference.svg": {
    "from": "apps/small/flisk-inference.svg",
    "sha": "75ce4f004153866e0a71fd65c30dcb2d33b364d8"
+  },
+  "assets/icons/flisk-mcp.svg": {
+   "from": "apps/small/flisk-mcp.svg",
+   "sha": "fc775860834bdae232a9759bbe60f90230e5def6"
   },
   "assets/icons/flisk-model.svg": {
    "from": "apps/small/flisk-model.svg",
@@ -756,6 +764,10 @@
    "from": "apps/small/library.svg",
    "sha": "3754588494fceb136fe51b7d68d7c73ef443ff71"
   },
+  "assets/icons/link-preview.svg": {
+   "from": "apps/small/link-preview.svg",
+   "sha": "237c2c247a5e085eadadd6161d4008e52254ef0c"
+  },
   "assets/icons/live-preview.svg": {
    "from": "apps/small/live-preview.svg",
    "sha": "f1afa8d3f0a76717b61c73f3275e48e55fa64224"
@@ -763,6 +775,10 @@
   "assets/icons/login.svg": {
    "from": "apps/small/login.svg",
    "sha": "236675b339e1bc7b2cbf9083c0aa9d9119dc6c87"
+  },
+  "assets/icons/mail-score.svg": {
+   "from": "apps/small/mail-score.svg",
+   "sha": "ce1830a0abf98cb5863796895a1426631f6dd627"
   },
   "assets/icons/maps.svg": {
    "from": "apps/small/maps.svg",
@@ -775,6 +791,10 @@
   "assets/icons/personal-demos.svg": {
    "from": "apps/small/personal-demos.svg",
    "sha": "9df9046016addde8c93e730116b08f880d8bace5"
+  },
+  "assets/icons/pin-check.svg": {
+   "from": "apps/small/pin-check.svg",
+   "sha": "f690286e00ebc6621bc776b63a868988623d0b9d"
   },
   "assets/icons/platform.svg": {
    "from": "apps/small/platform.svg",
@@ -799,6 +819,10 @@
   "assets/icons/readme-diagram.svg": {
    "from": "apps/small/readme-diagram.svg",
    "sha": "7d13c07796682da6a82515bd23974fcabd1a8111"
+  },
+  "assets/icons/real-package.svg": {
+   "from": "apps/small/real-package.svg",
+   "sha": "26bc3d44a38ec81b72f76225c0c96d22c542c1a5"
   },
   "assets/icons/run-my-agents.svg": {
    "from": "apps/small/run-my-agents.svg",
